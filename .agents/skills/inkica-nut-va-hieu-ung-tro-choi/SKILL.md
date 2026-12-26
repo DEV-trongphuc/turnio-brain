@@ -64,6 +64,20 @@ Bắt buộc:
 - Tiếng phát đúng lúc vợt chạm cầu, không phải lúc chạm nút.
 - Máy đặt "giảm chuyển động" thì bỏ rung màn hình và đứng hình.
 
+## Chữ tuyệt kỹ và màn ghép trận (lời chủ dự án 26/12, 19:13 và 19:17)
+- "các chữ tuyệt kỹ style đẹp mắt và nằm bên góc trái trượt bổ ra. style và hiệu ứng đẹp hơn": tên tuyệt kỹ và tốc độ cầu nằm mép trái, khoảng một phần tư chiều cao từ trên xuống; trượt từ ngoài mép vào kèm vệt sáng ngang, nền khói tan dần, số tốc độ đều nét. Không hiện giữa màn, không che cầu.
+- "THÊM CÁC HIỆU ỨNG GHÉP TRẬN đẹp mắt khi bắt đầu game hiệp": hai bên trượt vào gặp nhau ở chữ VS khoảng 1,2 giây, rồi "Hiệp 1, bắt đầu" khoảng 0,6 giây. Một phần dùng chung cho mọi môn. Không chặn nút, chạm là bỏ qua được.
+- Cả hai chỉ chạy bằng `transform` và `opacity`; không dùng `backdrop-filter` trong lúc chơi. Hai mục này là hướng làm, chưa có bản mẫu chạy được.
+
+## Chuột, phím, góc nhìn, thông báo (lời chủ dự án 26/12, 21:23 và 21:30)
+- Mỗi lần hiện bảng, hộp chọn hay modal thì nhả chuột ra ngay để bấm được; đóng lại thì khóa chuột như cũ.
+- Phím trong trò "tuyệt đối ko trùng" với phím đổi góc nhìn (V, B, C) hay phím tham quan. Đang chơi thì tắt nhóm phím kia, thoát trò thì bật lại.
+- Thoát trò hay thoát góc nhìn thì trả người chơi về đúng chỗ đứng và hướng nhìn trước khi vào, không nhảy về một vị trí cố định.
+- Trò nào cũng có một nút hình đổi góc nhìn ở mép bên, cùng một chỗ.
+- Trò cần lực (bắn bia, ném, đấm bao cát): bấm giữ phím cách là tụ lực, thả là ra đòn.
+- Thông báo thắng, lỗi: trượt từ mép trái vào và nằm bên trái, không hiện giữa màn.
+- Hộp mời người chơi trên điện thoại: việc phải làm nằm trên cùng. Nếu còn phần bên dưới thì phải nhìn ra là kéo được.
+
 ## Kiểm trước khi nói xong
 1. Dán `scripts/do-cham.js` vào ô chạy JavaScript của trang, bấm mười cái, chép kết quả. Làm trên cùng một máy với cầu lông và pickleball. Cầu lông phải bằng hoặc nhanh hơn. Khung chậm nhất sau chạm dưới 34 ms.
 2. Nộ đầy: nút Đánh rực lên, cú kế tiếp là tuyệt kỹ, đánh xong vòng nộ về 0.
