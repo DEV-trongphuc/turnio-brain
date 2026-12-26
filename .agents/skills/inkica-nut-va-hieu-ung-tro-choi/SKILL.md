@@ -4,6 +4,8 @@ description: "Dùng khi làm hoặc sửa nút bấm, bố cục nút, cảm gi�
 ---
 # Nút, chạm và hiệu ứng trong trò chơi
 
+**Phương châm của chủ dự án (26/12/2026): phát triển liên tục, không ngừng, đột phá sáng tạo, không giới hạn.** Cách làm dưới đây là điểm xuất phát, không phải trần; các việc phải hỏi trước vẫn hỏi.
+
 Chuẩn để so là nút của pickleball: `web/src/office3d/player/games/StrokeRing.tsx`, `action.ts`, `games.css`, và hiệu ứng ở `pickleball/impact.ts`. Trò mới dùng lại các tệp đó trước, chỉ vẽ riêng khi trò cần thêm.
 
 `mau/cum-nut-cau-long.html` là cụm nút cầu lông chạy được, có vòng tụ lực và vòng nộ: mở bằng điện thoại hoặc trình duyệt, bấm thử, rồi chép. Hình: `anh/cum-nut-mau.jpg`.

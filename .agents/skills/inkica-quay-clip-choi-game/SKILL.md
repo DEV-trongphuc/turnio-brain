@@ -4,6 +4,8 @@ description: "Dùng khi quay clip trò chơi trong văn phòng 3D (pickleball, c
 ---
 # Quay clip chơi game cho ra phim
 
+**Phương châm của chủ dự án (26/12/2026): phát triển liên tục, không ngừng, đột phá sáng tạo, không giới hạn.** Cách làm dưới đây là điểm xuất phát, không phải trần; các việc phải hỏi trước vẫn hỏi.
+
 Một clip đạt: mở lên là đang chơi, thấy rõ mặt và cú đánh, đổi góc theo nhịp bóng, chậm lại đúng cú quyết định, có tiếng khớp, kết ở người ăn mừng. Một pha dài 8 tới 15 giây; phim highlight ghép nhiều pha thì 30 tới 60 giây.
 
 ## Chủ dự án muốn (26/12, 15:56 tới 16:01)

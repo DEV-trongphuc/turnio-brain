@@ -4,6 +4,8 @@ description: "Dùng khi muốn một màn web tạo cảm giác choáng ngợp: 
 ---
 # Làm tương tác khiến người xem há hốc
 
+**Phương châm của chủ dự án (26/12/2026): phát triển liên tục, không ngừng, đột phá sáng tạo, không giới hạn.** Cách làm dưới đây là điểm xuất phát, không phải trần; các việc phải hỏi trước vẫn hỏi.
+
 Đúc từ sáu tương tác làm ngày 24/12/2026 cho INKICA (dòng sóng mùa, vòng năm từ khóa, dây việc, sóng tin, mưa hàng mới, đường săn tin). Lúc ghi, cả sáu mới chạy với dữ liệu thử, chưa thử trên điện thoại thật.
 
 ## 1. Gu cần nhắm tới

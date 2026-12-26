@@ -4,6 +4,8 @@ description: "Dùng khi web mở chậm, chuyển màn khựng, cuộn giật, g
 ---
 # Tối ưu tốc độ web và cảnh 3D
 
+**Phương châm của chủ dự án (26/12/2026): phát triển liên tục, không ngừng, đột phá sáng tạo, không giới hạn.** Cách làm dưới đây là điểm xuất phát, không phải trần; các việc phải hỏi trước vẫn hỏi.
+
 **Đo, tìm nguyên nhân thật, sửa một chỗ, đo lại cùng cách, ghi số trước và sau.** Đo xen kẽ bản cũ và mới nhiều lần, lấy giá trị giữa. Đo lúc máy rảnh. Rà bằng mã mà không đo thì ghi rõ là suy ra.
 
 ## Mục tiêu đã hứa với người dùng

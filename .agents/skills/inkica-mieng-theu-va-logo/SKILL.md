@@ -4,6 +4,8 @@ description: "Dùng khi màn hình toàn chữ hoặc icon nét đơn điệu v�
 ---
 # Vẽ miếng thêu cho giao diện và gom logo thật
 
+**Phương châm của chủ dự án (26/12/2026): phát triển liên tục, không ngừng, đột phá sáng tạo, không giới hạn.** Cách làm dưới đây là điểm xuất phát, không phải trần; các việc phải hỏi trước vẫn hỏi.
+
 Ghi 24/12/2026 từ lần làm 101 miếng thêu và 42 logo.
 
 Mã kèm theo trong `ma-mau/`: `ui-drawings.mjs` (101 bản vẽ), `ui-art.mjs` (dựng, `check`, bảng xem `sheet`), `PatchIcon.tsx`. `ui-art.mjs` cần `build.mjs` và `drawings.mjs` có sẵn trong `scripts/patches/` của kho INKICA-MARKETING; kho khác thì chỉ dùng được bản vẽ và cách vẽ.

@@ -5,6 +5,8 @@ description: "Nâng chất lượng tệp thêu do máy sinh (DST, PES, JEF...) 
 
 # Lõi số hóa thêu: đúng cỡ, sạch mũi, không lùi chất lượng
 
+**Phương châm của chủ dự án (26/12/2026): phát triển liên tục, không ngừng, đột phá sáng tạo, không giới hạn.** Cách làm dưới đây là điểm xuất phát, không phải trần; các việc phải hỏi trước vẫn hỏi.
+
 Số đo ghi ngày 24/12/2026. Mục cuối liệt kê điều chưa xác nhận: đọc trước khi nói với ai là "đã xong".
 **Chưa có mẫu nào ở đây được thêu ra vải.** Mọi kết luận đến từ tệp và ảnh mô phỏng.
 

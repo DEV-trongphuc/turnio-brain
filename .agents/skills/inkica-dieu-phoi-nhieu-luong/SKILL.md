@@ -4,6 +4,12 @@ description: "Dùng khi nhận dự án INKICA hoặc một dự án lớn, cầ
 ---
 # Điều phối nhiều luồng để đi nhanh mà không vỡ
 
+**Phương châm của chủ dự án (26/12/2026): phát triển liên tục, không ngừng, đột phá sáng tạo, không giới hạn.**
+
+- Xong một vòng thì chưa phải là hết: đo lại, chọn chỗ yếu nhất rồi mở vòng kế.
+- Tài liệu này là điểm xuất phát, không phải trần. Có cách hay hơn thì làm, so trước sau, rồi ghi lại vào đây cho người sau.
+- "Không giới hạn" là về ý tưởng và cách làm. Vẫn hỏi trước khi tốn tiền, dùng khóa hay tài khoản mới, đụng pháp lý, gửi hay đăng ra ngoài, hoặc làm việc không hoàn tác được. Số liệu vẫn phải thật.
+
 Đúc từ đợt INKICA 22 đến 24/12/2026, lúc cao điểm hơn 10 luồng chạy cùng lúc. Lời mới nhất của người dùng luôn thắng tệp này.
 
 ## Tinh thần

@@ -4,6 +4,8 @@ description: "Dùng khi cần tìm và ghép thêm nguồn tin, trend, từ khó
 ---
 # Săn nguồn dữ liệu mở và ghép vào app
 
+**Phương châm của chủ dự án (26/12/2026): phát triển liên tục, không ngừng, đột phá sáng tạo, không giới hạn.** Cách làm dưới đây là điểm xuất phát, không phải trần; các việc phải hỏi trước vẫn hỏi.
+
 Đúc từ đợt 24/12/2026: gọi thử hơn 110 địa chỉ trong một lượt, ghép 51 nguồn, thêm khoảng 25 MB bộ nhớ lúc cao nhất (đo trên máy đám mây, chưa đo trên máy chủ).
 
 ## 1. Xem app đang có gì trước
