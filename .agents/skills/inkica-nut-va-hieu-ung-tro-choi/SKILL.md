@@ -22,6 +22,8 @@ Chuẩn để so là nút của pickleball: `web/src/office3d/player/games/Strok
 - **Nút là kính khói bán trong suốt**, kiểu Pickleball: nền `rgba(16,19,27,0.56 tới 0.64)`, không đặc đen, cũng không nhạt trắng đục; viền đồng vàng ấm `#e6c67c`; hình đường cầu nét đậm màu kem; tên chữ trắng bên trái từng nút. Không dùng `backdrop-filter: blur`. Màu riêng của mỗi cú chỉ hiện khi chạm và trong hiệu ứng.
 - Kỹ năng không dùng được lúc này thì mờ hẳn hoặc ẩn. Pickleball ẩn luôn.
 - Tên cú vừa đánh hiện gần người chơi, nảy lên rồi tan trong 0,7 tới 0,9 giây, không nằm trên vợt hay giữa đường cầu.
+- Không ghi chữ "Đánh", "Giao" đè trong nút; hình là đủ.
+- Vào trò nào thì ô chọn đầu tiên là Inkica Bot, chơi được ngay, không bắt chọn nhân sự. Đánh với bot không có điểm kinh nghiệm (17:18).
 - Nửa phải màn hình cũng là nút Đánh, để mắt nhìn sân mà không phải nhìn nút.
 
 ## Cảm giác chạm (số thật của pickleball)
@@ -52,6 +54,8 @@ Bắt buộc:
 | Tuyệt kỹ | bùng nổ | như Đập, vệt dày hơn một chút, nhiều tia hơn, đứng hình tới 0,075 giây; vẫn không thành một mảng to |
 | Đập | nặng | gom sáng ở vợt, vệt sáng, đứng hình rất ngắn, rung nhẹ, sàn loé nơi cầu rơi |
 
+- **Đường bay là dải khí động, không phải một vệt phẳng** (26/12 17:17: "hiện đại chứ không phải là một vệt xấu quắc như game cũ ngày xưa"): dải cong mượt theo đường cầu, sáng ở mép, mỏng dần và tan về đuôi; vung vợt đủ ba pha lấy đà, quất, thu tay. Người chơi phải luôn thấy cầu đang ở đâu và sẽ rơi chỗ nào.
+- Ném phi tiêu, ném bóng: có tụ lực, nhưng không vẽ chấm canh sẵn, "để cho người chơi tự bắn tự lực và canh hướng chuẩn như bóng rổ" (16:52). Trúng hồng tâm thì bùng hiệu ứng.
 - Vệt mảnh, tan mượt, xong trong 0,6 giây. Không khói dày, không chớp cả màn hình, không che cầu.
 - Pickleball: dải sáng sau vợt, một vòng và 16 tia ở chỗ chạm; đứng hình 0,02 tới 0,075 giây theo lực, lúc đó trò chạy ở tốc độ 0,04.
 - Mọi vật của hiệu ứng tạo một lần lúc vào sân, dùng lại. Trong lúc chơi không tạo vật mới, không tạo mảng mới.

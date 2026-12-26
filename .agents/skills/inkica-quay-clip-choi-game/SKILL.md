@@ -10,6 +10,10 @@ Một clip đạt: mở lên là đang chơi, thấy rõ mặt và cú đánh, �
 - "video sau này nó xuất Mp4. độ nét cao". Chỉ gửi mp4 H.264, từ 1920 px trở lên, không gửi webm.
 - "Xuất lại cho tôi các video highlight trò chơi dài hơn và ở dạng MP4 cực nét."
 - "Tất cả các animation hiệu ứng đẹp mắt của các trò chơi highlight quay phim hết cho tôi. Góc nhìn thứ nhất."
+- 17:21: "video quay cuối cùng thì sẽ là video điện thoại, không có chơi máy tính nha, UI điện thoại nét. Và trước khi chơi các highlight thì sẽ quay cảnh quay điện ảnh của các sân. Đầu tiên quay hết tất cả các sân xong rồi mới vào chơi highlight."
+- 17:22: sân nắng sáng, có robot Inkica ngồi ghế trọng tài.
+
+Phim tổng có hai hồi. Hồi một: máy bay chậm qua từng sân, nắng sáng, có robot trọng tài, không có giao diện. Hồi hai: highlight từng trò trên giao diện điện thoại nằm ngang.
 
 Vậy phim chính là **góc nhìn thứ nhất** (`quay-tay.mjs`, mặc định đã là góc này): thấy tay, vợt, nút, hiệu ứng. Cảnh từ bảy góc máy (`quay-tran.mjs`) chỉ để mở đầu, quay chậm cú quyết định và ăn mừng. Mỗi trò một phim, đủ mọi cú và mọi hiệu ứng của trò đó.
 
