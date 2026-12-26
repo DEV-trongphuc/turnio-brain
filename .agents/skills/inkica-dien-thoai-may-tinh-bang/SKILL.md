@@ -4,6 +4,8 @@ description: "Dùng khi thiết kế hoặc sửa giao diện web trên điện 
 ---
 # Giao diện điện thoại và máy tính bảng
 
+**Phương châm của chủ dự án (26/12/2026): phát triển liên tục, không ngừng, đột phá sáng tạo, không giới hạn.** Cách làm dưới đây là điểm xuất phát, không phải trần; các việc phải hỏi trước vẫn hỏi.
+
 Nguyên tắc: thiết kế riêng cho ngón tay, không thu nhỏ bản máy tính.
 
 ## Mốc bề rộng đã dùng

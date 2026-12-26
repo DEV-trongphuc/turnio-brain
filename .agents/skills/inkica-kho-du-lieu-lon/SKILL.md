@@ -4,6 +4,8 @@ description: "Dùng khi app chậm hoặc sắp nạp nhiều dữ liệu, cần
 ---
 # Kho dữ liệu lớn trên máy nhỏ
 
+**Phương châm của chủ dự án (26/12/2026): phát triển liên tục, không ngừng, đột phá sáng tạo, không giới hạn.** Cách làm dưới đây là điểm xuất phát, không phải trần; các việc phải hỏi trước vẫn hỏi.
+
 Trình tự: **đo, tìm nguyên nhân thật, sửa một chỗ, đo lại cùng cách, ghi số trước và sau.** Máy của đợt INKICA: 2 GB, app 480 MB (heap 211 MB), Postgres 384 MB.
 
 ## 1. Thử trước bằng dữ liệu giả

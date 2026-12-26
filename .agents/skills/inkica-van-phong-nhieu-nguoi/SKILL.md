@@ -4,6 +4,8 @@ description: "Dùng khi làm văn phòng 3D nhiều người thật cùng vào: 
 ---
 # Văn phòng 3D nhiều người
 
+**Phương châm của chủ dự án (26/12/2026): phát triển liên tục, không ngừng, đột phá sáng tạo, không giới hạn.** Cách làm dưới đây là điểm xuất phát, không phải trần; các việc phải hỏi trước vẫn hỏi.
+
 Kết quả cần có: hai người ở hai máy đứng cùng phòng, thấy nhau, nói chuyện bằng mic, ngồi cà phê và đánh hết một ván pickleball mà không ai thấy bóng nhảy.
 
 Đọc theo việc:

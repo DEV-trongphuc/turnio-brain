@@ -4,6 +4,8 @@ description: "Dùng khi một màn hình web bị chê thô, toàn chữ, rối 
 ---
 # Làm đẹp một màn hình
 
+**Phương châm của chủ dự án (26/12/2026): phát triển liên tục, không ngừng, đột phá sáng tạo, không giới hạn.** Cách làm dưới đây là điểm xuất phát, không phải trần; các việc phải hỏi trước vẫn hỏi.
+
 Mục tiêu: nhìn 3 giây là biết điều quan trọng nhất, giàu thông tin mà không rối, có chiều sâu, không giống giao diện AI làm hàng loạt.
 
 ## Trình tự
