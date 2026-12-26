@@ -24,12 +24,17 @@ Rút từ hơn năm mươi lượt chê, khen thật. Áp cho mọi app, trừ c
 | "Cái modal UI trong đây xấu quá" | Cửa sổ, ngăn kéo, bộ lọc bên trong phải đẹp bằng bên ngoài |
 | "hiệu ứng ... chứ ko 1 mảng to đùng như này" | Hiệu ứng mảnh, sáng, tan nhanh |
 | "ko sài người anime nhé" | Không nhân vật anime |
+| Ngăn kéo chi tiết co thành dải hẹp lề trắng hai bên | Đặt bố cục đủ rộng hoặc chia cột theo nội dung để không thừa nền trắng |
+| Thẻ trống trơn thiếu ngữ cảnh hoặc avatar bot sai chất liệu | Thẻ tổng quan đủ nghĩa; linh vật Inkica Bot dùng đúng mẫu chính thức của app |
+| Nút cầu lông xấu, vệt bay cũ, hoặc tự canh hồng tâm phi tiêu | Thống nhất nút kính khói bán trong suốt; vệt bay mảnh hiện đại; tự canh lực & hướng |
 
 ## Được khen, làm thêm
 - Chạm một thứ thì những gì liên quan sáng lên, phần còn lại mờ đi.
 - Vật giữ nguyên danh tính khi đổi cách xếp: cùng một chấm bay từ bản đồ sang hàng.
 - Mỗi màn một bố cục theo nội dung của nó, nhưng chung một ngôn ngữ.
 - Nút trò chơi kiểu kính khói bán trong suốt, viền đồng vàng: "style bên trái oke hơn nhé".
+- Icon thêu tinh gọn đúng chỗ, bảng nhiều hàng đặt trần chiều cao + cuộn trong với tiêu đề dính (`sticky`).
+- Đấu nhanh chọn sẵn ô đầu với Inkica Bot (chơi với Bot **0 XP**, thắng người thật hoặc giải mới lên điểm kinh nghiệm).
 
 ## Màu, chữ, khung
 - Nền sáng có màu. Nền tối cũng phải trau chuốt như nền sáng.

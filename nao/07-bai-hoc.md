@@ -13,6 +13,8 @@ Thêm dòng mới ở cuối bảng đúng nhóm. Mỗi dòng: chuyện gì, cá
 | Giữ hình lại để gộp vào báo cáo | Có hình là gửi liền |
 | Đưa thêm hướng màu khi họ đã chê | Chê hướng mới hai lần thì về bản cũ, dừng đề xuất |
 | Ước giờ rồi trễ | Đo tốc độ thật rồi mới hẹn |
+| Giao diện sửa xong thiếu bằng chứng so sánh | Luôn chụp và kiểm mắt **Trước → Sau** cạnh nhau (ảnh nét hoặc MP4 1080p) trước khi báo cáo |
+| Clip cảnh điện ảnh đặt nhầm góc quay lưng bảng rổ / quay ra cầu | Soi từng ảnh mở màn trước khi ghép clip cuối; ưu tiên khung điện thoại sắc nét |
 
 ## Khi làm
 | Chuyện đã xảy ra | Từ nay |
@@ -26,6 +28,9 @@ Thêm dòng mới ở cuối bảng đúng nhóm. Mỗi dòng: chuyện gì, cá
 | Quên chụp bản trước ở hơn nửa số ca | Chụp ngay khi mở màn |
 | Màn đẹp với ít dữ liệu, vỡ khi dữ liệu gấp ba | Thử với lượng lớn hơn hiện tại nhiều lần |
 | Tự học từ một lần bấm nhầm | Có nút "Bấm nhầm", loại lần đó ra khỏi việc học |
+| Săn nguồn chỉ đuổi shop mới, bỏ đói shop cũ | Làm mới xoay vòng cả shop cũ đã kiểm khi có mẫu mới và chỉ số mới |
+| Lỗi 502 ở cửa đăng nhập do giữ kết nối lệch Caddy | Căn đúng `keepAliveTimeout` / timeout proxy ngược để không cắt ngang tay |
+| Dịch API sang Rust dễ lọt cache chung hoặc bỏ sót lọc người xem | Bắt buộc giữ nguyên lọc theo người xem (`viewer`) và `Cache-Control: private` |
 
 ## Về thiết kế
 Xem mục "Bị chê" ở `04-gu-thiet-ke.md`.
