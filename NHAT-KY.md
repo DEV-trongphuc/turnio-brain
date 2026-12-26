@@ -1,0 +1,7 @@
+# Nhật ký bộ não
+
+Mới nhất ở trên. Sửa skill ngay trong kho thì cột "Đổi gì" bắt đầu bằng **SKILL**.
+
+| Lúc (giờ VN) | Ai | Đổi gì |
+|---|---|---|
+| 26/12/2026 18:10 | Claude, dự án Inkica Agent MKT | Dựng bộ não: chín tệp nền, ba thẻ dự án, 13 skill, 78 ca giao diện trước và sau, công cụ kiểm, đồng bộ, cài |

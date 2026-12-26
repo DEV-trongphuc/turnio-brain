@@ -1,0 +1,3 @@
+(async () => { const d = await new Promise(res => { const a = []; let last = performance.now(); const t0 = last; const f = t => { a.push(t - last); last = t; if (t - t0 < 4000) requestAnimationFrame(f); else res(a); }; requestAnimationFrame(f); setTimeout(() => res(a), 6000); });
+  const s = [...d].sort((x,y) => x-y); const q = p => Math.round(s[Math.min(s.length-1, Math.floor(s.length*p))]*10)/10; const sum = d.reduce((x,y) => x+y, 0);
+  return JSON.stringify({frames: d.length, fps: Math.round(d.length*10000/Math.max(sum,1))/10, p50: q(0.5), p95: q(0.95), max: q(1), over33: d.filter(x => x > 33.4).length, over50: d.filter(x => x > 50).length, over100: d.filter(x => x > 100).length, vis: document.visibilityState}); })()

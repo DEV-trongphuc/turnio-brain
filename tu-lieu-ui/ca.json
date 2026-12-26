@@ -1,0 +1,3450 @@
+{
+ "nhom": {
+  "May tinh": "Màn máy tính",
+  "Tung khoi": "Từng khối",
+  "Dien thoai": "Điện thoại",
+  "May tinh bang": "Máy tính bảng",
+  "Muot": "Mượt, lề và khung",
+  "Chi co sau": "Màn mới, chỉ có ảnh sau",
+  "Ngoai giao dien": "Ngoài giao diện: nhân sự 3D và hình bài"
+ },
+ "ca": [
+  {
+   "id": "trung-tam-da-nen-tang",
+   "nhom": "May tinh",
+   "ten": "Trung tâm đa nền tảng",
+   "loi": [
+    {
+     "gio": "24/12 13:22",
+     "loai": "chê",
+     "loi": "các kênh ở mọi nơi đều có icon app. Làm đẹp và dễ nhìn các giao diện như này thay đổi nâng cấp UI UX, trải nghiệm đột phá"
+    }
+   ],
+   "xau": "Sáu ô số ngang nhau, nút lọc hai hàng, mười thẻ kênh mỗi thẻ chín khối chữ nên trang dài gấp đôi.",
+   "sua": "Một câu kết luận kèm thanh màu; mỗi kênh một dòng có logo; kênh lỗi lên đầu; chi tiết vào ngăn kéo.",
+   "hoc": "Trả lời câu hỏi của màn trước, danh sách sau. Mục lỗi đứng đầu. Vạch đỏ bên trái dòng lỗi ở bản này đừng chép lại: ngày 25/12 bạn đã chốt không dùng viền màu.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/trung-tam-da-nen-tang/ghep-1.jpg",
+     "w": 1800,
+     "h": 1446
+    },
+    {
+     "k": "sau",
+     "f": "anh/trung-tam-da-nen-tang/sau-1.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/trung-tam-da-nen-tang/sau-2.jpg",
+     "w": 780,
+     "h": 3422
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "cua-so-thiet-lap",
+   "nhom": "May tinh",
+   "ten": "Cửa sổ thiết lập tài khoản kênh",
+   "loi": [],
+   "xau": "Bốn bước là bốn viên rời như tab, có tới hai nút thoát.",
+   "sua": "Bốn bước nối thành một đường tiến độ, bỏ nút Đóng thừa.",
+   "hoc": "Việc nhiều bước phải thấy đang ở đâu và còn bao xa.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/cua-so-thiet-lap/ghep-1.jpg",
+     "w": 1800,
+     "h": 650
+    },
+    {
+     "k": "sau",
+     "f": "anh/cua-so-thiet-lap/sau-1.jpg",
+     "w": 1440,
+     "h": 900
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "luong-tu-dong-danh-sach",
+   "nhom": "May tinh",
+   "ten": "Danh sách luồng tự động",
+   "loi": [],
+   "xau": "Dòng toàn chữ, số bước chỉ là con số.",
+   "sua": "Mỗi luồng một biểu tượng, các bước thành chuỗi biểu tượng nối nhau.",
+   "hoc": "Quy trình thì vẽ thành chuỗi, đừng tả bằng câu.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/luong-tu-dong-danh-sach/ghep-1.jpg",
+     "w": 1800,
+     "h": 455
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "luong-tu-dong-ban-do",
+   "nhom": "May tinh",
+   "ten": "Luồng tự động thành bản đồ dòng chảy",
+   "loi": [],
+   "xau": "Mười bảy dòng giống nhau, cột số toàn 0, không thấy khách đang ở bước nào.",
+   "sua": "Mọi luồng nằm trên một trục thời gian; mở một luồng thì thấy dòng khách đi qua từng bước; có nút Hình và Bảng, bấm vào khách mở ngăn chi tiết.",
+   "hoc": "Hình là chính, bảng là cách xem phụ. Có tìm kiếm và ngăn chi tiết từng người.",
+   "dl": "app thật và dữ liệu thử",
+   "anh": [
+    {
+     "k": "truoc",
+     "f": "anh/luong-tu-dong-ban-do/truoc-1.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/luong-tu-dong-ban-do/sau-1.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/luong-tu-dong-ban-do/sau-2.jpg",
+     "w": 1440,
+     "h": 1000
+    },
+    {
+     "k": "sau",
+     "f": "anh/luong-tu-dong-ban-do/sau-3.jpg",
+     "w": 1440,
+     "h": 1000
+    },
+    {
+     "k": "sau",
+     "f": "anh/luong-tu-dong-ban-do/sau-4.jpg",
+     "w": 1440,
+     "h": 1000
+    },
+    {
+     "k": "sau",
+     "f": "anh/luong-tu-dong-ban-do/sau-5.jpg",
+     "w": 1440,
+     "h": 1000
+    },
+    {
+     "k": "sau",
+     "f": "anh/luong-tu-dong-ban-do/sau-6.jpg",
+     "w": 1440,
+     "h": 1000
+    },
+    {
+     "k": "sau",
+     "f": "anh/luong-tu-dong-ban-do/sau-7.jpg",
+     "w": 1280,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/luong-tu-dong-ban-do/sau-8.jpg",
+     "w": 390,
+     "h": 1220
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "ba-man",
+   "nhom": "May tinh",
+   "ten": "Tích hợp, Nhân sự ảo, Làm được gì",
+   "loi": [
+    {
+     "gio": "24/12 23:03",
+     "loai": "dặn",
+     "loi": "RÀ TOÀN BỘ nhé, toàn bộ màn hình chỗ nào thô khô cứng quá thì tối ưu, chỗ nào hợp thêm phù hợp icon thêu thì cho vào…"
+    }
+   ],
+   "xau": "Tích hợp là hai cột tên khóa; Nhân sự ảo là sáu ô số rời nhau; Làm được gì là danh sách một cột.",
+   "sua": "Tích hợp thành bản đồ kết nối về giữa; các phòng nối nhau bằng đường giao việc; Làm được gì có miếng thêu theo mục tiêu và hai cột.",
+   "hoc": "Mỗi màn một bố cục theo nội dung của nó, đừng dùng một khuôn thẻ cho mọi màn.",
+   "dl": "app thật và dữ liệu thử",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/ba-man/ghep-1.jpg",
+     "w": 1800,
+     "h": 2397
+    },
+    {
+     "k": "sau",
+     "f": "anh/ba-man/sau-1.jpg",
+     "w": 1440,
+     "h": 1505
+    },
+    {
+     "k": "sau",
+     "f": "anh/ba-man/sau-2.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/ba-man/sau-3.jpg",
+     "w": 1800,
+     "h": 1125
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "cai-dat",
+   "nhom": "May tinh",
+   "ten": "Cài đặt",
+   "loi": [
+    {
+     "gio": "24/12 22:56",
+     "loai": "dặn",
+     "loi": "các màn hình cuộn dài thì cho giới hạn chiều cao, scroll trong nhé"
+    },
+    {
+     "gio": "24/12 23:00",
+     "loai": "chê",
+     "loi": "lấy các logo favicon thật lưu vào sài cho đẹp đừng để thô quá"
+    },
+    {
+     "gio": "24/12 23:03",
+     "loai": "dặn",
+     "loi": "RÀ TOÀN BỘ nhé, toàn bộ màn hình chỗ nào thô khô cứng quá thì tối ưu, chỗ nào hợp thêm phù hợp icon thêu thì cho vào…"
+    }
+   ],
+   "xau": "Quy tắc, bộ đọc, con số đều là một cột dòng chữ, bên phải trống; nguồn dài hàng trăm dòng, câu \"Không đọc\" lặp ở mọi dòng.",
+   "sua": "Hai cột thẻ có biểu tượng, quy tắc hiện luôn nội dung và bảng màu, nguồn có logo thật và cuộn trong khung.",
+   "hoc": "Danh sách dài phải có trần chiều cao và cuộn trong. Nhãn lặp thì nói một lần ở đầu nhóm.",
+   "dl": "app thật và dữ liệu thử",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/cai-dat/ghep-1.jpg",
+     "w": 1800,
+     "h": 2397
+    },
+    {
+     "k": "sau",
+     "f": "anh/cai-dat/sau-1.jpg",
+     "w": 1440,
+     "h": 1000
+    },
+    {
+     "k": "sau",
+     "f": "anh/cai-dat/sau-2.jpg",
+     "w": 1440,
+     "h": 1000
+    },
+    {
+     "k": "sau",
+     "f": "anh/cai-dat/sau-3.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/cai-dat/sau-4.jpg",
+     "w": 1800,
+     "h": 1125
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "mau-dang-lan",
+   "nhom": "May tinh",
+   "ten": "Vũ trụ mẫu thành Mẫu đang lan",
+   "loi": [
+    {
+     "gio": "25/12 04:07",
+     "loai": "chê",
+     "loi": "Tôi ko thích style vũ trụ mẫu đó."
+    }
+   ],
+   "xau": "Đám mây hàng trăm nghìn chấm màu: lạ mắt nhưng không thấy mẫu nào, không biết làm gì tiếp.",
+   "sua": "Ảnh mẫu thật, to, gom theo nhóm giống nhau; mở nhóm ra thấy shop nào đăng trước.",
+   "hoc": "Người bán cần nhìn thấy hàng. Đừng bày đám mây chấm, dù kỹ thuật hay tới đâu.",
+   "dl": "thật (ảnh hàng công khai)",
+   "anh": [
+    {
+     "k": "truoc",
+     "f": "anh/mau-dang-lan/truoc-1.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/mau-dang-lan/sau-1.jpg",
+     "w": 1440,
+     "h": 1085
+    },
+    {
+     "k": "sau",
+     "f": "anh/mau-dang-lan/sau-2.jpg",
+     "w": 1440,
+     "h": 770
+    },
+    {
+     "k": "sau",
+     "f": "anh/mau-dang-lan/sau-3.jpg",
+     "w": 1800,
+     "h": 1125
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "ban-do-san-pham",
+   "nhom": "May tinh",
+   "ten": "Bản đồ sản phẩm phóng to vô tận",
+   "loi": [
+    {
+     "gio": "25/12 03:56",
+     "loai": "chê",
+     "loi": "còn UI này khiếp quá"
+    },
+    {
+     "gio": "25/12 04:33",
+     "loai": "hỏi",
+     "loi": "cái thị trường phóng to vô tận này này có lag UI quá ko"
+    }
+   ],
+   "xau": "Hàng chục nghìn ảnh li ti rải kín bản đồ, nhãn nước đè lên nhau, nhìn như nhiễu.",
+   "sua": "Mỗi vùng một chồng vài ảnh to, tên và số ở dưới; phóng vào mới tách ra từng nước, từng shop.",
+   "hoc": "Ở xa chỉ cho xem vài ảnh đại diện thật to. Chi tiết hiện dần theo mức phóng.",
+   "dl": "thật (ảnh hàng công khai)",
+   "anh": [
+    {
+     "k": "truoc",
+     "f": "anh/ban-do-san-pham/truoc-1.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "truoc",
+     "f": "anh/ban-do-san-pham/truoc-2.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "truoc",
+     "f": "anh/ban-do-san-pham/truoc-3.jpg",
+     "w": 780,
+     "h": 1688
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-do-san-pham/sau-1.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-do-san-pham/sau-2.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-do-san-pham/sau-3.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-do-san-pham/sau-4.jpg",
+     "w": 1266,
+     "h": 892
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-do-san-pham/sau-5.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-do-san-pham/sau-6.jpg",
+     "w": 1800,
+     "h": 1125
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "kho-ban-chay",
+   "nhom": "May tinh",
+   "ten": "Kho bán chạy: từ thảm ảnh tới bản đồ",
+   "loi": [
+    {
+     "gio": "24/12 18:35",
+     "loai": "dặn",
+     "loi": "chỗ này cho trải full ô card ko bo tròn và scroll trong đó là zoom ko cần giữ ctrl"
+    },
+    {
+     "gio": "24/12 18:38",
+     "loai": "chê",
+     "loi": "các chỗ ảnh này ko tải được"
+    },
+    {
+     "gio": "24/12 18:37",
+     "loai": "dặn",
+     "loi": "shop nền tảng nào có icon đó. các bộ lọc chuyên sâu hơn nữa"
+    },
+    {
+     "gio": "24/12 18:39",
+     "loai": "dặn",
+     "loi": "bộ lọc thêm nữa 1 ngày 3 ngày 7 ngày,... hoặc nhập số"
+    },
+    {
+     "gio": "24/12 18:39",
+     "loai": "dặn",
+     "loi": "nút bán chạy nhất đặc biệt hơn"
+    }
+   ],
+   "xau": "Kho 27 nghìn rồi 78 nghìn mẫu thành một thảm ô vuông; ảnh chưa tải thành ô trống, viền ngoài chỉ còn nhiễu màu.",
+   "sua": "Bản đồ theo vùng làm cách xem mặc định, cách xem cả kho còn trong hàng nút; khung trải kín thẻ, cuộn là phóng.",
+   "hoc": "Dữ liệu tăng gấp ba thì cách vẽ cũ có thể hỏng. Thử lại màn với lượng dữ liệu lớn hơn hiện tại.",
+   "dl": "thật (ảnh hàng công khai)",
+   "anh": [
+    {
+     "k": "truoc",
+     "f": "anh/kho-ban-chay/truoc-1.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "truoc",
+     "f": "anh/kho-ban-chay/truoc-2.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/kho-ban-chay/sau-1.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/kho-ban-chay/sau-2.jpg",
+     "w": 1800,
+     "h": 1125
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "man-duyet",
+   "nhom": "May tinh",
+   "ten": "Màn Duyệt toàn màn hình",
+   "loi": [
+    {
+     "gio": "25/12 00:24",
+     "loai": "dặn",
+     "loi": "Có 1 màn hình focus dang card story chỉ để duyệt… kèm ảnh nhân sự động thái ngày giờ đề xuất. Tùy theo pc hoặc mobile mà làm cho đẹp"
+    },
+    {
+     "gio": "25/12 03:56",
+     "loai": "chê",
+     "loi": "bên avatar to quá."
+    },
+    {
+     "gio": "25/12 04:41",
+     "loai": "chê",
+     "loi": "cái chỗ vuốt trái phải duyệt thôi dễ nhầm thành next quá cho nó như kiểu story đi bấm nút duyệt hoặc không còn bấm trái phải hoặc vuốt thì next prev như story. giữ animation"
+    }
+   ],
+   "xau": "Chân dung nhân sự chiếm một phần ba thẻ, lấn bài cần duyệt. Quẹt phải là duyệt nên dễ duyệt nhầm.",
+   "sua": "Chân dung nhỏ cùng hàng với tên; quẹt chỉ để xem bài trước, bài sau; duyệt hay từ chối phải bấm nút.",
+   "hoc": "Cử chỉ giữ đúng nghĩa người dùng đã quen. Việc có hậu quả thì phải bấm nút, không gắn vào quẹt.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "truoc",
+     "f": "anh/man-duyet/truoc-1.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "truoc",
+     "f": "anh/man-duyet/truoc-2.jpg",
+     "w": 390,
+     "h": 844
+    },
+    {
+     "k": "sau",
+     "f": "anh/man-duyet/sau-1.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/man-duyet/sau-2.jpg",
+     "w": 1800,
+     "h": 904
+    },
+    {
+     "k": "sau",
+     "f": "anh/man-duyet/sau-3.jpg",
+     "w": 1800,
+     "h": 637
+    },
+    {
+     "k": "sau",
+     "f": "anh/man-duyet/sau-4.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/man-duyet/sau-5.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/man-duyet/sau-6.jpg",
+     "w": 390,
+     "h": 844
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "cong-cu-ai",
+   "nhom": "May tinh",
+   "ten": "Công cụ AI: chín khả năng",
+   "loi": [
+    {
+     "gio": "24/12 13:36",
+     "loai": "chê",
+     "loi": "các icon đẹp hoặc gì đó cho đẹp hơn"
+    },
+    {
+     "gio": "24/12 18:54",
+     "loai": "chê",
+     "loi": "chỗ này rất xấu và thô nhé, các icon thay thêu icon đc thì thay, … TẤT CẢ NGUỒN ĐỀU DÙNG icon logo của họ ko để chữ ko nhé"
+    },
+    {
+     "gio": "25/12 14:47",
+     "loai": "chê",
+     "loi": "THAY CÁC ICON THÊU VÀO ĐÂY NHÉ chỗ này chưa đẹp"
+    }
+   ],
+   "xau": "Chín thẻ giống hệt nhau, ba viên thuốc nguồn và một đường gợn như nhau ở mỗi thẻ, không biết cái nào đáng chú ý.",
+   "sua": "Khả năng nóng nhất thành thẻ lớn có biểu đồ, bốn thẻ vừa, bốn thẻ nhỏ; mỗi khả năng một miếng thêu riêng.",
+   "hoc": "Thứ bậc trước, trang trí sau. Thay icon mà vẫn chín thẻ bằng nhau thì vẫn thô.",
+   "dl": "app thật và dữ liệu thử",
+   "anh": [
+    {
+     "k": "truoc",
+     "f": "anh/cong-cu-ai/truoc-1.jpg",
+     "w": 1440,
+     "h": 2045
+    },
+    {
+     "k": "truoc",
+     "f": "anh/cong-cu-ai/truoc-2.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/cong-cu-ai/sau-1.jpg",
+     "w": 1410,
+     "h": 1036
+    },
+    {
+     "k": "sau",
+     "f": "anh/cong-cu-ai/sau-2.jpg",
+     "w": 732,
+     "h": 2610
+    },
+    {
+     "k": "sau",
+     "f": "anh/cong-cu-ai/sau-3.jpg",
+     "w": 1440,
+     "h": 900
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "chi-so-trend",
+   "nhom": "May tinh",
+   "ten": "Trang Đồng hồ trend công khai",
+   "loi": [
+    {
+     "gio": "24/12 13:14",
+     "loai": "chê",
+     "loi": "nhìn hơi còn thô và chưa trực quan lắm, thêm các icon thêu vào nữa là đẹp"
+    }
+   ],
+   "xau": "Mười thẻ cùng một màu xanh, chỉ khác chữ, nhìn xa không phân biệt được chủ đề.",
+   "sua": "Mỗi chủ đề một miếng thêu và một màu, gom theo việc nên làm, đầu trang có ngay ba chủ đề dẫn đầu.",
+   "hoc": "Nhìn từ xa phải đoán được từng thẻ nói gì khi che chữ đi.",
+   "dl": "thật (số công khai)",
+   "anh": [
+    {
+     "k": "truoc",
+     "f": "anh/chi-so-trend/truoc-1.jpg",
+     "w": 1440,
+     "h": 4725
+    },
+    {
+     "k": "sau",
+     "f": "anh/chi-so-trend/sau-1.jpg",
+     "w": 1440,
+     "h": 4717
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "tong-quan",
+   "nhom": "May tinh",
+   "ten": "Tổng quan: việc cần bạn lên đầu",
+   "loi": [
+    {
+     "gio": "24/12 18:56",
+     "loai": "dặn",
+     "loi": "các chỗ bố cục khó nhìn hao hao và khó nuốt như v tối ưu dần nhé bạn. cả giao diện UI UX mobile tablet nữa nhé."
+    }
+   ],
+   "xau": "Sáu ô số ngang nhau và bốn dòng việc đã xong nằm trên cùng, còn việc cần người quyết thì ở góc dưới.",
+   "sua": "Một việc lớn ở giữa có xem trước bài thật và nút Duyệt, các việc kế xếp bên phải.",
+   "hoc": "Đưa việc cần người lên đầu, báo cáo việc máy đã làm xuống sau.",
+   "dl": "app thật và dữ liệu thử",
+   "anh": [
+    {
+     "k": "truoc",
+     "f": "anh/tong-quan/truoc-1.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/tong-quan/sau-1.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/tong-quan/sau-2.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/tong-quan/sau-3.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/tong-quan/sau-4.jpg",
+     "w": 1800,
+     "h": 3317
+    },
+    {
+     "k": "sau",
+     "f": "anh/tong-quan/sau-5.jpg",
+     "w": 1800,
+     "h": 1273
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "diem-tin-luc-vang",
+   "nhom": "May tinh",
+   "ten": "Điểm tin lúc vắng",
+   "loi": [
+    {
+     "gio": "24/12 23:51",
+     "loai": "chê",
+     "loi": "cái này cũng quá xấu thô và trống bao la"
+    },
+    {
+     "gio": "25/12 00:10",
+     "loai": "chê",
+     "loi": "cái này ở đâu mà UI LỎM v"
+    }
+   ],
+   "xau": "Bên trái một mảng xanh trống có ba tấm thẻ và biểu tượng con dấu, bên phải một dòng chữ rồi khoảng trắng tới tận nút bấm.",
+   "sua": "Nội dung thật lấp nửa hình: tên khách, bài đã đăng, lượt bấm; bên phải danh sách ngắn có giờ chờ.",
+   "hoc": "Khoảng trống phải có chủ ý. Dùng chính nội dung làm hình, đừng đặt một biểu tượng giữa mảng màu.",
+   "dl": "app thật và dữ liệu thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/diem-tin-luc-vang/sau-1.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/diem-tin-luc-vang/sau-2.jpg",
+     "w": 1800,
+     "h": 980
+    },
+    {
+     "k": "sau",
+     "f": "anh/diem-tin-luc-vang/sau-3.jpg",
+     "w": 1800,
+     "h": 980
+    },
+    {
+     "k": "sau",
+     "f": "anh/diem-tin-luc-vang/sau-4.jpg",
+     "w": 1800,
+     "h": 980
+    },
+    {
+     "k": "sau",
+     "f": "anh/diem-tin-luc-vang/sau-5.jpg",
+     "w": 1800,
+     "h": 980
+    },
+    {
+     "k": "sau",
+     "f": "anh/diem-tin-luc-vang/sau-6.jpg",
+     "w": 1640,
+     "h": 864
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "cua-so-vang",
+   "nhom": "May tinh",
+   "ten": "Bản đồ Cửa sổ vàng",
+   "loi": [
+    {
+     "gio": "24/12 22:54",
+     "loai": "chê",
+     "loi": "UI này ko ổn khá xấu thay đổi làm đẹp mới lên"
+    }
+   ],
+   "xau": "Một biểu đồ phân tán sáu chấm trên nền trống, cạnh là ô số và bảng; lẫn tên biến kỹ thuật tiếng Anh ở đầu màn.",
+   "sua": "Mỗi dịp lễ là một ô cửa kính có miếng thêu, cửa mở là đang kịp, dưới là lịch và hàng thật.",
+   "hoc": "Lấy hình ảnh từ chính tên của màn. Không để tên biến kỹ thuật lộ ra giao diện.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/cua-so-vang/sau-1.jpg",
+     "w": 1240,
+     "h": 1543
+    },
+    {
+     "k": "sau",
+     "f": "anh/cua-so-vang/sau-2.jpg",
+     "w": 1240,
+     "h": 770
+    },
+    {
+     "k": "sau",
+     "f": "anh/cua-so-vang/sau-3.jpg",
+     "w": 1240,
+     "h": 770
+    },
+    {
+     "k": "sau",
+     "f": "anh/cua-so-vang/sau-4.jpg",
+     "w": 1600,
+     "h": 1900
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "ngan-cong-cu-ai",
+   "nhom": "May tinh",
+   "ten": "Ngăn chi tiết khả năng và công cụ",
+   "loi": [
+    {
+     "gio": "25/12 14:49",
+     "loai": "chê",
+     "loi": "UI BÊN TRONG NÀY CŨNG QUÁ THÔ ĐI"
+    }
+   ],
+   "xau": "Ba cột chữ nhỏ và đường dẫn dày đặc, hai biểu đồ gần như giống nhau, không có điểm nhấn.",
+   "sua": "Ba ô trả lời ở đầu (nên cho thấy, nên viết, Inkica có gì), số lớn cạnh biểu đồ, lời khen chê gom nhóm có miếng thêu.",
+   "hoc": "Ngăn chi tiết cũng phải có câu trả lời ở đầu. Đẹp ở ngoài mà bấm vào thô thì vẫn bị chê.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/ngan-cong-cu-ai/sau-1.jpg",
+     "w": 1800,
+     "h": 1299
+    },
+    {
+     "k": "sau",
+     "f": "anh/ngan-cong-cu-ai/sau-2.jpg",
+     "w": 1800,
+     "h": 1309
+    },
+    {
+     "k": "sau",
+     "f": "anh/ngan-cong-cu-ai/sau-3.jpg",
+     "w": 1800,
+     "h": 1051
+    },
+    {
+     "k": "sau",
+     "f": "anh/ngan-cong-cu-ai/sau-4.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/ngan-cong-cu-ai/sau-5.jpg",
+     "w": 1800,
+     "h": 1681
+    },
+    {
+     "k": "sau",
+     "f": "anh/ngan-cong-cu-ai/sau-6.jpg",
+     "w": 1800,
+     "h": 1130
+    },
+    {
+     "k": "sau",
+     "f": "anh/ngan-cong-cu-ai/sau-7.jpg",
+     "w": 780,
+     "h": 6142
+    },
+    {
+     "k": "sau",
+     "f": "anh/ngan-cong-cu-ai/sau-8.jpg",
+     "w": 780,
+     "h": 3080
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "khach-hang",
+   "nhom": "May tinh",
+   "ten": "Khách hàng: bậc thang khách",
+   "loi": [
+    {
+     "gio": "25/12 00:16",
+     "loai": "chê",
+     "loi": "các chỗ này đảm bảo có chỗ xem list table. search. ấn vào ra drawer hoặc model detail từng user chi tiết nhÉ. UI chảy cục tròn tôi không thích lắm"
+    },
+    {
+     "gio": "25/12 00:17",
+     "loai": "dặn",
+     "loi": "có bảng thôi chứ k phải lấy nó làm phần chính"
+    },
+    {
+     "gio": "25/12 00:17",
+     "loai": "dặn",
+     "loi": "có chỗ đổi view dạng bảng thôi"
+    }
+   ],
+   "xau": "Bản nháp đầu: mỗi khách là một chấm tròn chảy theo dòng, không tìm được ai và không có bảng.",
+   "sua": "Bậc thang từ ghé web tới mua lại, có ô tìm, nút Hình, Bảng, ngăn chi tiết từng khách; vẽ riêng cho lúc chưa có khách hoặc mới một khách.",
+   "hoc": "Hình là chính, bảng là cách xem phụ, luôn có tìm kiếm. Đẹp với 110 khách thử chưa đủ, phải vẽ riêng cho 0 và 1 khách.",
+   "dl": "app thật và dữ liệu thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/khach-hang/sau-1.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/khach-hang/sau-2.jpg",
+     "w": 1800,
+     "h": 1518
+    },
+    {
+     "k": "sau",
+     "f": "anh/khach-hang/sau-3.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/khach-hang/sau-4.jpg",
+     "w": 1280,
+     "h": 800
+    },
+    {
+     "k": "sau",
+     "f": "anh/khach-hang/sau-5.jpg",
+     "w": 820,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/khach-hang/sau-6.jpg",
+     "w": 390,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/khach-hang/sau-7.jpg",
+     "w": 585,
+     "h": 1266
+    },
+    {
+     "k": "sau",
+     "f": "anh/khach-hang/sau-8.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/khach-hang/sau-9.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/khach-hang/sau-10.jpg",
+     "w": 1440,
+     "h": 900
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "ngan-keo",
+   "nhom": "May tinh",
+   "ten": "Ngăn kéo rộng tới thanh bên",
+   "loi": [
+    {
+     "gio": "24/12 18:34",
+     "loai": "dặn",
+     "loi": "drawer tới sidebar luôn, overlay tối và mờ blur, icon back nằm giữa khoảng còn lại của overlay"
+    },
+    {
+     "gio": "24/12 12:56",
+     "loai": "dặn",
+     "loi": "TẤT CẢ các drawer như này trong app, cho dài hẳn tới sidebar bố cục layout lại cho đẹp hợp lý để xem 1 lần nhiều thông tin luôn. overlay có iconback button để biết bấm vào thoát."
+    }
+   ],
+   "xau": "Ngăn kéo hẹp khoảng một phần ba màn, nội dung bị ép thành cột dài.",
+   "sua": "Ngăn kéo trải tới thanh bên, nội dung hai cột, nền phủ tối và mờ, nút quay lại ở phần còn lộ.",
+   "hoc": "Mở chi tiết ra là thấy hết trong một lần nhìn.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/ngan-keo/sau-1.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/ngan-keo/sau-2.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/ngan-keo/sau-3.jpg",
+     "w": 1440,
+     "h": 900
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "radar",
+   "nhom": "May tinh",
+   "ten": "Radar chủ đề đang lên",
+   "loi": [
+    {
+     "gio": "24/12 13:17",
+     "loai": "chê",
+     "loi": "rada cho nền kiểu style đẹp nguyên card luôn, rada này làm cho đẹp hơn"
+    }
+   ],
+   "xau": "Vòng tròn nền trắng nằm lọt trong thẻ, tên đè lên nhau ở góc đông chủ đề.",
+   "sua": "Nền phủ kín cả thẻ, chia cung theo chủ đề, nhãn né nhau, dư thì gộp thành số.",
+   "hoc": "Hình lớn thì cho nền trải hết thẻ, đừng để hình lọt thỏm trong khung trắng.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/radar/sau-1.jpg",
+     "w": 578,
+     "h": 697
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "doi-san-tin",
+   "nhom": "May tinh",
+   "ten": "Đội săn tin và mức độ chắc",
+   "loi": [
+    {
+     "gio": "24/12 18:26",
+     "loai": "chê",
+     "loi": "các icon hoặc gì đó thêu hay gì đó thêm ở đây UI nữa thay vì chữu không nhé"
+    },
+    {
+     "gio": "24/12 13:23",
+     "loai": "dặn",
+     "loi": "các badge màu tương thích cho các cấp độ chắc, khá chắc,.."
+    },
+    {
+     "gio": "24/12 18:49",
+     "loai": "chê",
+     "loi": "ui chỗ này còn thô quá nè."
+    }
+   ],
+   "xau": "Danh sách kết luận toàn chữ, mức chắc chỉ là chữ thường lẫn trong tiêu đề.",
+   "sua": "Mỗi kết luận một miếng thêu theo chủ đề, bằng chứng thành ô xanh đỏ, mức chắc có màu và vạch riêng.",
+   "hoc": "Độ tin cậy phải nhìn ra được mà không cần đọc.",
+   "dl": "app thật",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/doi-san-tin/sau-1.jpg",
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/doi-san-tin/sau-2.jpg",
+     "w": 866,
+     "h": 92
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "lich-cuon-phim",
+   "nhom": "May tinh",
+   "ten": "Lịch đăng thành cuộn phim",
+   "loi": [
+    {
+     "gio": "24/12 23:14",
+     "loai": "dặn",
+     "loi": "animation phải thật cực kỳ cực kỳ khủng khiếp trực quan dễ hiểu dễ nhìn. animation và animation"
+    }
+   ],
+   "xau": "",
+   "sua": "Bài đăng là khung hình trên cuộn phim theo ngày, kéo khung để dời giờ, có nút hoàn tác.",
+   "hoc": "Chuyển động hay nhất là khi tay kéo và thấy ngay điều sẽ xảy ra, kèm đường lui.",
+   "dl": "app thật và dữ liệu thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/lich-cuon-phim/sau-1.jpg",
+     "w": 1440,
+     "h": 1000
+    },
+    {
+     "k": "sau",
+     "f": "anh/lich-cuon-phim/sau-2.jpg",
+     "w": 1440,
+     "h": 1000
+    },
+    {
+     "k": "sau",
+     "f": "anh/lich-cuon-phim/sau-3.jpg",
+     "w": 1440,
+     "h": 1000
+    },
+    {
+     "k": "sau",
+     "f": "anh/lich-cuon-phim/sau-4.jpg",
+     "w": 768,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/lich-cuon-phim/sau-5.jpg",
+     "w": 390,
+     "h": 844
+    },
+    {
+     "k": "sau",
+     "f": "anh/lich-cuon-phim/sau-6.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/lich-cuon-phim/sau-7.jpg",
+     "w": 1800,
+     "h": 1125
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "email-hop-thu",
+   "nhom": "May tinh",
+   "ten": "Sự kiện, Email, Hộp thư",
+   "loi": [],
+   "xau": "",
+   "sua": "Dòng chảy từ nguồn tới kết quả; hộp thư xếp khách theo thời gian còn lại để trả lời.",
+   "hoc": "Câu kết luận nằm ở tiêu đề, hình bên dưới chứng minh câu đó.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/email-hop-thu/sau-1.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/email-hop-thu/sau-2.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/email-hop-thu/sau-3.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/email-hop-thu/sau-4.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/email-hop-thu/sau-5.jpg",
+     "w": 1440,
+     "h": 900
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "noi-dung-email-bai-hoc",
+   "nhom": "May tinh",
+   "ten": "Bài học, Mẫu email, Kiến thức bot, Danh sách báo",
+   "loi": [
+    {
+     "gio": "24/12 13:10",
+     "loai": "dặn",
+     "loi": "CHỖ này tất cả các đầu báo lớn đều có logo icon riêng của họ lấy về lưu trữ hết đi"
+    }
+   ],
+   "xau": "",
+   "sua": "Thành phẩm thật thu nhỏ cạnh danh sách; hàng nghìn báo gom theo nước có cờ và logo; xếp hạng thành thanh.",
+   "hoc": "Có thành phẩm thật thì cho xem thành phẩm, đừng tả.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/noi-dung-email-bai-hoc/sau-1.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/noi-dung-email-bai-hoc/sau-2.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/noi-dung-email-bai-hoc/sau-3.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/noi-dung-email-bai-hoc/sau-4.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/noi-dung-email-bai-hoc/sau-5.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/noi-dung-email-bai-hoc/sau-6.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/noi-dung-email-bai-hoc/sau-7.jpg",
+     "w": 1440,
+     "h": 1379
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "hom-nay-nen-lam-gi",
+   "nhom": "May tinh",
+   "ten": "Hôm nay nên làm gì",
+   "loi": [],
+   "xau": "",
+   "sua": "Một việc lớn có bằng chứng nối bằng đường tới công cụ, ba việc phụ bên cạnh; ngày không đủ chắc thì chỉ một dòng.",
+   "hoc": "Không đủ chắc thì nói ít lại, đừng lấp chỗ trống bằng gợi ý yếu.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/hom-nay-nen-lam-gi/sau-1.jpg",
+     "w": 1128,
+     "h": 531
+    },
+    {
+     "k": "sau",
+     "f": "anh/hom-nay-nen-lam-gi/sau-2.jpg",
+     "w": 1440,
+     "h": 1000
+    },
+    {
+     "k": "sau",
+     "f": "anh/hom-nay-nen-lam-gi/sau-3.jpg",
+     "w": 1440,
+     "h": 1000
+    },
+    {
+     "k": "sau",
+     "f": "anh/hom-nay-nen-lam-gi/sau-4.jpg",
+     "w": 732,
+     "h": 1326
+    },
+    {
+     "k": "sau",
+     "f": "anh/hom-nay-nen-lam-gi/sau-5.jpg",
+     "w": 1128,
+     "h": 126
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "nguoi-ban-xem-gi",
+   "nhom": "May tinh",
+   "ten": "Nên cho người bán xem gì",
+   "loi": [
+    {
+     "gio": "25/12 12:26",
+     "loai": "chê",
+     "loi": "chỗ này dữ liệu thật ko hay mock mà thấy qua giờ y chang và có 5 card v"
+    },
+    {
+     "gio": "25/12 12:26",
+     "loai": "dặn",
+     "loi": "tối thiếu 6 card đi"
+    }
+   ],
+   "xau": "Năm thẻ dịp lễ trên lưới ba cột, hàng dưới hụt một ô; nội dung đứng yên nên bị tưởng là dữ liệu giả.",
+   "sua": "Sáu thẻ kín hàng, trộn tin sốt, ngày nhỏ và trend; ghi giờ cập nhật.",
+   "hoc": "Lưới phải kín hàng. Khối ít đổi thì ghi giờ cập nhật, nếu không người dùng nghi là giả.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/nguoi-ban-xem-gi/sau-1.jpg",
+     "w": 1170,
+     "h": 1310
+    },
+    {
+     "k": "sau",
+     "f": "anh/nguoi-ban-xem-gi/sau-2.jpg",
+     "w": 390,
+     "h": 1290
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "cac-nam-truoc",
+   "nhom": "May tinh",
+   "ten": "Ngày này năm trước",
+   "loi": [],
+   "xau": "",
+   "sua": "Mỗi năm một hàng lướt ngang, thẻ có ảnh và đường quan tâm.",
+   "hoc": "Dữ liệu nhiều năm thì mỗi năm một hàng, cùng thước đo để so.",
+   "dl": "thật (số công khai)",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/cac-nam-truoc/sau-1.jpg",
+     "w": 1800,
+     "h": 1250
+    },
+    {
+     "k": "sau",
+     "f": "anh/cac-nam-truoc/sau-2.jpg",
+     "w": 1800,
+     "h": 1250
+    },
+    {
+     "k": "sau",
+     "f": "anh/cac-nam-truoc/sau-3.jpg",
+     "w": 1800,
+     "h": 1250
+    },
+    {
+     "k": "sau",
+     "f": "anh/cac-nam-truoc/sau-4.jpg",
+     "w": 780,
+     "h": 1688
+    },
+    {
+     "k": "sau",
+     "f": "anh/cac-nam-truoc/sau-5.jpg",
+     "w": 780,
+     "h": 1688
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "nguoi-lam-thu-cong",
+   "nhom": "May tinh",
+   "ten": "Người làm đồ thủ công đang làm gì",
+   "loi": [
+    {
+     "gio": "25/12 14:34",
+     "loai": "chê",
+     "loi": "đây nữa đa dạng phát triển icon thêu là khúc này nè"
+    }
+   ],
+   "xau": "Hai cột từ khóa trần trụi, đoạn giải thích cách đếm dài bốn dòng nằm ngay đầu khối.",
+   "sua": "Từ đang tăng thành thẻ có miếng thêu và thanh số; cách đếm gấp xuống cuối.",
+   "hoc": "Cách tính để cuối, gấp lại. Phần đầu dành cho kết quả.",
+   "dl": "thật (số công khai)",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/nguoi-lam-thu-cong/sau-1.jpg",
+     "w": 1410,
+     "h": 1384
+    },
+    {
+     "k": "sau",
+     "f": "anh/nguoi-lam-thu-cong/sau-2.jpg",
+     "w": 1560,
+     "h": 946
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "bai-dang",
+   "nhom": "May tinh",
+   "ten": "Bài đăng",
+   "loi": [
+    {
+     "gio": "24/12 13:22",
+     "loai": "chê",
+     "loi": "các kênh ở mọi nơi đều có icon app. Làm đẹp và dễ nhìn các giao diện như này thay đổi nâng cấp UI UX, trải nghiệm đột phá"
+    }
+   ],
+   "xau": "Tên kênh trong biểu đồ chỉ là chữ, thẻ bài đầy ô xám \"Chưa có hình\".",
+   "sua": "Kênh có logo ở bộ lọc, biểu đồ và thẻ; bài chờ duyệt đứng đầu trang.",
+   "hoc": "Logo kênh phải có ở mọi nơi nhắc tới kênh.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/bai-dang/sau-1.jpg",
+     "w": 1440,
+     "h": 1700
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "hoi-nhan-su",
+   "nhom": "May tinh",
+   "ten": "Hỏi nhân sự ảo",
+   "loi": [
+    {
+     "gio": "24/12 12:54",
+     "loai": "dặn",
+     "loi": "hỏi này thì hiện ra cái khung chat như trò chuyện trong 3D nhưng style ở đây"
+    }
+   ],
+   "xau": "Ô hỏi nằm lẫn trong hồ sơ nhân sự, không có chỗ xem câu trả lời.",
+   "sua": "Khung trò chuyện trong ngăn kéo, trả lời kèm số liệu đã dùng.",
+   "hoc": "Câu trả lời của máy phải kèm bằng chứng mở ra xem được.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/hoi-nhan-su/sau-1.jpg",
+     "w": 1440,
+     "h": 900
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "tab-dinh",
+   "nhom": "Tung khoi",
+   "ten": "Tab Xu hướng một trang, tab dính",
+   "loi": [
+    {
+     "gio": "25/12 04:58",
+     "loai": "chê",
+     "loi": "bấm thì scroll tới thôi, còn show thì show full khúc này. các tin báo về bỏ border màu, cho các kiểu thumbn như này ổn hơn . các subtab lớn cho sticky khi scrolll đẹp"
+    }
+   ],
+   "xau": "Tab con ẩn bớt nội dung, bấm qua lại mới thấy hết; mỗi tin có vạch xanh dưới chân.",
+   "sua": "Trang hiện đủ mọi khối, tab chỉ là chỗ nhảy và dính trên đầu; tin có ảnh nhỏ, bỏ vạch màu.",
+   "hoc": "Tab con của một trang dài là mục lục, không phải công tắc ẩn hiện.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/tab-dinh/ghep-1.jpg",
+     "w": 1800,
+     "h": 823
+    },
+    {
+     "k": "sau",
+     "f": "anh/tab-dinh/sau-1.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/tab-dinh/sau-2.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/tab-dinh/sau-3.jpg",
+     "w": 1800,
+     "h": 1497
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "dau-hieu-som",
+   "nhom": "Tung khoi",
+   "ten": "Dấu hiệu sớm",
+   "loi": [
+    {
+     "gio": "25/12 14:33",
+     "loai": "chê",
+     "loi": "UI này chưa đẹp cần nâng cấp"
+    },
+    {
+     "gio": "25/12 12:39",
+     "loai": "dặn",
+     "loi": "nổi bật ở giao diện 1 tý"
+    },
+    {
+     "gio": "24/12 18:49",
+     "loai": "chê",
+     "loi": "mạnh độ là gì á"
+    }
+   ],
+   "xau": "Sáu ô bằng nhau, mỗi ô một đường ba mốc gần như trống; động đất ở nơi xa đứng ngang với chuyện bán được hàng.",
+   "sua": "Tín hiệu đáng làm thành thẻ lớn có hình và đường lan; tin chỉ để biết gom thành dòng nhỏ.",
+   "hoc": "Xếp theo mức hữu ích cho người đọc, không theo thứ tự nguồn trả về. Đơn vị đo phải nói bằng lời thường.",
+   "dl": "thử, gõ lại theo tín hiệu thật",
+   "anh": [
+    {
+     "k": "truoc",
+     "f": "anh/dau-hieu-som/truoc-1.jpg",
+     "w": 1692,
+     "h": 782
+    },
+    {
+     "k": "truoc",
+     "f": "anh/dau-hieu-som/truoc-2.jpg",
+     "w": 732,
+     "h": 1524
+    },
+    {
+     "k": "sau",
+     "f": "anh/dau-hieu-som/sau-1.jpg",
+     "w": 1692,
+     "h": 1124
+    },
+    {
+     "k": "sau",
+     "f": "anh/dau-hieu-som/sau-2.jpg",
+     "w": 732,
+     "h": 2362
+    },
+    {
+     "k": "sau",
+     "f": "anh/dau-hieu-som/sau-3.jpg",
+     "w": 1692,
+     "h": 1434
+    },
+    {
+     "k": "sau",
+     "f": "anh/dau-hieu-som/sau-4.jpg",
+     "w": 732,
+     "h": 3368
+    },
+    {
+     "k": "sau",
+     "f": "anh/dau-hieu-som/sau-5.jpg",
+     "w": 1692,
+     "h": 1434
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "nguon-wikipedia",
+   "nhom": "Tung khoi",
+   "ten": "Nguồn Wikipedia và thanh cuộn",
+   "loi": [
+    {
+     "gio": "25/12 14:35",
+     "loai": "chê",
+     "loi": "ghi đúng nguồn còn nút ấn tiktok để bên trong để v người ta tưởng là nguồn tiktok á"
+    },
+    {
+     "gio": "25/12 14:41",
+     "loai": "dặn",
+     "loi": "các style scroll cho gọn đẹp style chung nhé"
+    }
+   ],
+   "xau": "Nút tìm trên TikTok nằm sát con số nên bị hiểu là nguồn của số; thanh cuộn mặc định to và xám. Số \"gấp 1.752 lần\" cũng sai.",
+   "sua": "Cạnh số chỉ còn logo nguồn; nút sang nơi khác nằm trong chi tiết; một kiểu thanh cuộn mảnh cho cả app; tính lại số.",
+   "hoc": "Logo cạnh con số luôn được đọc là nguồn. Số lạ quá thì soi lại phép tính trước khi làm đẹp.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/nguon-wikipedia/ghep-1.jpg",
+     "w": 1800,
+     "h": 1087
+    },
+    {
+     "k": "sau",
+     "f": "anh/nguon-wikipedia/sau-1.jpg",
+     "w": 1800,
+     "h": 473
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "bo-loc-cot",
+   "nhom": "Tung khoi",
+   "ten": "Bộ lọc từng cột của bảng",
+   "loi": [
+    {
+     "gio": "25/12 14:12",
+     "loai": "chê",
+     "loi": "các bộ lọc này chưa linh hoạt tương thích và ko bấm đc"
+    }
+   ],
+   "xau": "Biểu đồ trong bộ lọc nhìn như bấm được mà không bấm được; hai ô Từ, Đến trống không gợi ý gì.",
+   "sua": "Kéo thẳng trên biểu đồ để chọn khoảng, mốc nhanh kèm số dòng còn lại, chân ghi \"Còn X trên Y\".",
+   "hoc": "Thứ gì trông bấm được thì phải bấm được. Cho biết kết quả trước khi áp lọc.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "truoc",
+     "f": "anh/bo-loc-cot/truoc-1.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/bo-loc-cot/sau-1.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/bo-loc-cot/sau-2.jpg",
+     "w": 1170,
+     "h": 844
+    },
+    {
+     "k": "sau",
+     "f": "anh/bo-loc-cot/sau-3.jpg",
+     "w": 1440,
+     "h": 620
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "dich-tieu-de",
+   "nhom": "Tung khoi",
+   "ten": "Dịch tiêu đề tin",
+   "loi": [
+    {
+     "gio": "25/12 12:25",
+     "loai": "dặn",
+     "loi": "các tin vừa về có cách nào dịch tiêu đề sang ngôn ngữ đang chọn ko."
+    }
+   ],
+   "xau": "Dải tin đầy chữ Hoa, Hàn, Nhật, người dùng không đọc được.",
+   "sua": "Tiêu đề hiện theo ngôn ngữ đang chọn, có dấu cho biết là bản dịch và xem lại được bản gốc.",
+   "hoc": "Đẹp mà không đọc được thì vô dụng. Dịch máy phải ghi rõ là dịch máy.",
+   "dl": "thật (tin công khai)",
+   "anh": [
+    {
+     "k": "truoc",
+     "f": "anh/dich-tieu-de/truoc-1.jpg",
+     "w": 1800,
+     "h": 1250
+    },
+    {
+     "k": "sau",
+     "f": "anh/dich-tieu-de/sau-1.jpg",
+     "w": 1800,
+     "h": 1250
+    },
+    {
+     "k": "sau",
+     "f": "anh/dich-tieu-de/sau-2.jpg",
+     "w": 1800,
+     "h": 1250
+    },
+    {
+     "k": "sau",
+     "f": "anh/dich-tieu-de/sau-3.jpg",
+     "w": 585,
+     "h": 1500
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "tin-co-hinh",
+   "nhom": "Tung khoi",
+   "ten": "Tin nào cũng có hình, nguồn nào cũng có logo",
+   "loi": [
+    {
+     "gio": "24/12 18:25",
+     "loai": "chê",
+     "loi": "các logo báo đã lên rồi chưa mà sao vẫn còn chữ tròn v"
+    },
+    {
+     "gio": "24/12 18:57",
+     "loai": "dặn",
+     "loi": "thêm icon thêu đa dạng và sử dụng hợp lý thôi chứu ko phải nhồi nhét đầy hết nhé"
+    },
+    {
+     "gio": "24/12 23:05",
+     "loai": "dặn",
+     "loi": "hạn chế thôi đừng lạm dụng quá nha"
+    }
+   ],
+   "xau": "Báo không có logo thì hiện chữ cái trong vòng tròn, cả danh sách thành hàng chấm màu.",
+   "sua": "Logo thật cho nguồn; tin không ảnh thì có miếng thêu đúng chủ đề.",
+   "hoc": "Miếng thêu dùng nơi nó giúp phân biệt, không rải khắp. Hình sai chủ đề tệ hơn không có hình.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/tin-co-hinh/sau-1.jpg",
+     "w": 820,
+     "h": 960
+    },
+    {
+     "k": "sau",
+     "f": "anh/tin-co-hinh/sau-2.jpg",
+     "w": 1500,
+     "h": 1178
+    },
+    {
+     "k": "sau",
+     "f": "anh/tin-co-hinh/sau-3.jpg",
+     "w": 1640,
+     "h": 3010
+    },
+    {
+     "k": "sau",
+     "f": "anh/tin-co-hinh/sau-4.jpg",
+     "w": 1150,
+     "h": 560
+    },
+    {
+     "k": "sau",
+     "f": "anh/tin-co-hinh/sau-5.jpg",
+     "w": 1100,
+     "h": 520
+    },
+    {
+     "k": "sau",
+     "f": "anh/tin-co-hinh/sau-6.jpg",
+     "w": 1440,
+     "h": 830
+    },
+    {
+     "k": "sau",
+     "f": "anh/tin-co-hinh/sau-7.jpg",
+     "w": 1500,
+     "h": 3010
+    },
+    {
+     "k": "sau",
+     "f": "anh/tin-co-hinh/sau-8.jpg",
+     "w": 1440,
+     "h": 900
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "cong-cu-khac",
+   "nhom": "Tung khoi",
+   "ten": "Công cụ AI khác: bảng giá",
+   "loi": [
+    {
+     "gio": "24/12 13:35",
+     "loai": "chê",
+     "loi": "mấy cái này format lại cho đẹp nha. các luồng tối ưu UI UX cũng rà mấy chỗ thô thô này làm cho đẹp chuẩn hơn, giá cho table đẹp gì đó dễ nhìn,..."
+    }
+   ],
+   "xau": "Giá và câu chữ chép nguyên từ trang của họ, dồn thành một khối chữ xám.",
+   "sua": "Giá thành bảng có cột gói, giá, điều kiện; phần chữ còn lại chia nhóm và gấp lại.",
+   "hoc": "Dữ liệu cào về phải được xếp lại, đừng in thẳng ra màn.",
+   "dl": "thật (trang công khai)",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/cong-cu-khac/sau-1.jpg",
+     "w": 1440,
+     "h": 1735
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "logo-cua-hang",
+   "nhom": "Tung khoi",
+   "ten": "Logo cuối Cửa hàng 3D",
+   "loi": [
+    {
+     "gio": "25/12 14:54",
+     "loai": "dặn",
+     "loi": "của hàng cuối cùng có logo inkica nhé"
+    }
+   ],
+   "xau": "Trong ảnh gửi kèm, cuối lối đi chỉ có chữ INKICA in hoa, chưa phải logo có giọt nước.",
+   "sua": "Logo đúng tỉ lệ, đủ màu trên tường cuối, sàn phản chiếu nhẹ.",
+   "hoc": "Điểm mắt nhìn tới cuối cùng là chỗ đặt thương hiệu.",
+   "dl": "thật (ảnh hàng công khai)",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/logo-cua-hang/sau-1.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/logo-cua-hang/sau-2.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/logo-cua-hang/sau-3.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/logo-cua-hang/sau-4.jpg",
+     "w": 780,
+     "h": 1400
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "mang-xa-hoi",
+   "nhom": "Tung khoi",
+   "ten": "Xu hướng từng mạng",
+   "loi": [
+    {
+     "gio": "24/12 18:29",
+     "loai": "chê",
+     "loi": "màn hình này tối ưu cho đẹp UI chuẩn hơn, hiển thị các thumb (nếu có hình ảnh đẹp) Thêm nhiều quốc gia, youtube trend là 1 hàng riêng rồi đừng chia các cột sau này nhiều thêm nữa lại ko đủ cột. thêm lá cờ trước nước. NÓI CHUNG LÀ CÒN NHIỀU CHỖ CÒN THÔ LẮM."
+    }
+   ],
+   "xau": "Ba mạng chia ba cột, hai cột trống vì chưa có khóa và in luôn tên biến kỹ thuật ra màn hình.",
+   "sua": "Mỗi mạng một hàng, có cờ trước tên nước.",
+   "hoc": "Xếp theo hàng thì thêm nguồn không vỡ bố cục. Không in tên biến ra màn.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/mang-xa-hoi/sau-1.jpg",
+     "w": 1440,
+     "h": 1011
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "dt-chien-dich",
+   "nhom": "Dien thoai",
+   "ten": "Chiến dịch",
+   "loi": [],
+   "xau": "Chi tiết kế hoạch chèn vào giữa trang, cuộn mãi mới tới nút.",
+   "sua": "Chi tiết là tấm trượt lên, nút Từ chối và Duyệt ghim ở đáy.",
+   "hoc": "Nút quyết định phải luôn trong tầm ngón cái.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/dt-chien-dich/ghep-1.jpg",
+     "w": 900,
+     "h": 954
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "dt-khach-ghe-web",
+   "nhom": "Dien thoai",
+   "ten": "Khách ghé web và thao tác của khách",
+   "loi": [],
+   "xau": "Bảng máy tính bị cắt cột bên phải, không đọc được trạng thái.",
+   "sua": "Mỗi khách thành một thẻ ba dòng, đủ nhóm, nguồn, giờ và điểm.",
+   "hoc": "Bảng trên điện thoại phải thành thẻ, không phải bảng bị cắt.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/dt-khach-ghe-web/ghep-1.jpg",
+     "w": 900,
+     "h": 954
+    },
+    {
+     "k": "ghep",
+     "f": "anh/dt-khach-ghe-web/ghep-2.jpg",
+     "w": 900,
+     "h": 954
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "dt-bai-dang",
+   "nhom": "Dien thoai",
+   "ten": "Bài đăng và hàng tab phụ",
+   "loi": [],
+   "xau": "Ô \"Chưa có hình\" to chiếm nửa màn, chỉ thấy hai bài; tab phụ gấp trong ô thả xuống thứ hai.",
+   "sua": "Mỗi bài một dòng có ảnh nhỏ, thấy năm bài; tab phụ trượt ngang.",
+   "hoc": "Đếm số mục thấy được ở màn đầu. Ảnh trống thì thu nhỏ, đừng phóng to chỗ thiếu.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/dt-bai-dang/ghep-1.jpg",
+     "w": 900,
+     "h": 954
+    },
+    {
+     "k": "ghep",
+     "f": "anh/dt-bai-dang/ghep-2.jpg",
+     "w": 900,
+     "h": 954
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "dt-luot-2",
+   "nhom": "Dien thoai",
+   "ten": "Bản đồ liên hệ, Đề xuất quảng cáo, Shop",
+   "loi": [
+    {
+     "gio": "24/12 18:42",
+     "loai": "chê",
+     "loi": "qua tab này sao đổi thành dropdown v. cái bảng đồ liên hệ này rất hay sao ko cho ra màn UI tab chính mà lại ẩn trong modal"
+    },
+    {
+     "gio": "24/12 19:06",
+     "loai": "khen",
+     "loi": "các chỗ tương tác này rất wow nè. CẦN THÊM NHỮNG CHỖ TẠO CẢM GIÁC ĐỘT PHÁ NHƯ VẬY NỮA…"
+    }
+   ],
+   "xau": "Bản đồ liên hệ mất hết đường nối, còn danh sách thẻ; đề xuất quảng cáo chỉ còn nhãn và phần trăm, mất tên; thông báo Shop dài bảy dòng.",
+   "sua": "Đường nối vẽ theo chiều dọc; đề xuất có tên và lý do; thông báo rút còn một dòng; trên máy tính bản đồ thành tab chính.",
+   "hoc": "Thứ hay phải nằm ngoài. Thu về điện thoại thì vẽ lại theo chiều dọc và giữ phần làm nên ý nghĩa.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/dt-luot-2/ghep-1.jpg",
+     "w": 864,
+     "h": 1218
+    },
+    {
+     "k": "ghep",
+     "f": "anh/dt-luot-2/ghep-2.jpg",
+     "w": 864,
+     "h": 1218
+    },
+    {
+     "k": "ghep",
+     "f": "anh/dt-luot-2/ghep-3.jpg",
+     "w": 864,
+     "h": 1218
+    },
+    {
+     "k": "sau",
+     "f": "anh/dt-luot-2/sau-1.jpg",
+     "w": 1800,
+     "h": 1125
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "dt-luot-3",
+   "nhom": "Dien thoai",
+   "ten": "Công cụ AI và Khách hàng",
+   "loi": [],
+   "xau": "Mỗi khả năng một thẻ cao với ba viên nguồn xếp chồng; khối trống to đẩy danh sách khách xuống.",
+   "sua": "Mỗi khả năng một dòng có thanh so sánh; khối trống thu gọn.",
+   "hoc": "Thông tin so sánh được thì cho chung một thước đo.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/dt-luot-3/ghep-1.jpg",
+     "w": 1692,
+     "h": 1600
+    },
+    {
+     "k": "ghep",
+     "f": "anh/dt-luot-3/ghep-2.jpg",
+     "w": 888,
+     "h": 2200
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "dt-menu",
+   "nhom": "Dien thoai",
+   "ten": "Bảng menu và số bị che",
+   "loi": [
+    {
+     "gio": "25/12 09:17",
+     "loai": "chê",
+     "loi": "các Ui chưa tới ưu mở lên thì bị giật giật. app icon menu nên cho style khác đẹp hơn. còn các lỗi tồn động UI che số che…"
+    }
+   ],
+   "xau": "Menu là lưới ô xám với icon nét mảnh; số đè lên hình ở thẻ phòng ban.",
+   "sua": "Icon kiểu ứng dụng, mỗi mục một màu; dời số khỏi vùng bị che.",
+   "hoc": "Menu là nơi nhìn nhiều nhất, đáng để có màu và hình riêng từng mục.",
+   "dl": "ảnh trước chụp app thật (chỉ có số đếm), ảnh sau dữ liệu thử",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/dt-menu/ghep-1.jpg",
+     "w": 1507,
+     "h": 1610
+    },
+    {
+     "k": "ghep",
+     "f": "anh/dt-menu/ghep-2.jpg",
+     "w": 1507,
+     "h": 1610
+    },
+    {
+     "k": "sau",
+     "f": "anh/dt-menu/sau-1.jpg",
+     "w": 585,
+     "h": 1266
+    },
+    {
+     "k": "sau",
+     "f": "anh/dt-menu/sau-2.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/dt-menu/sau-3.jpg",
+     "w": 1800,
+     "h": 1125
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "dt-thanh-duoi",
+   "nhom": "Dien thoai",
+   "ten": "Thanh dưới kiểu ứng dụng",
+   "loi": [
+    {
+     "gio": "25/12 13:28",
+     "loai": "dặn",
+     "loi": "bên marketing các icon đẹp nổi bật ở giữa style icon app đẹp to ko bị bóp sát padding"
+    }
+   ],
+   "xau": "Năm icon xám nhỏ, sát mép dưới.",
+   "sua": "Icon màu, nút giữa to và nhô lên, có khoảng thở.",
+   "hoc": "Nút dùng nhiều nhất đứng giữa, to hơn, nổi hơn.",
+   "dl": "ảnh trước chụp app thật (chỉ có số đếm), ảnh sau dữ liệu thử",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/dt-thanh-duoi/ghep-1.jpg",
+     "w": 1800,
+     "h": 1296
+    },
+    {
+     "k": "sau",
+     "f": "anh/dt-thanh-duoi/sau-1.jpg",
+     "w": 585,
+     "h": 1266
+    },
+    {
+     "k": "sau",
+     "f": "anh/dt-thanh-duoi/sau-2.jpg",
+     "w": 585,
+     "h": 1266
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "dt-kieu-momo-tong-quan",
+   "nhom": "Dien thoai",
+   "ten": "Tổng quan kiểu MoMo",
+   "loi": [
+    {
+     "gio": "25/12 13:28",
+     "loai": "dặn",
+     "loi": "tham khảo UI của momo biến tấu dùng đc thì dùng cho các app"
+    }
+   ],
+   "xau": "Thẻ lồng trong thẻ, hai lớp khung ăn mất bề ngang; số trơ trọi không biết tăng hay giảm.",
+   "sua": "Thẻ trắng một lớp trên nền nhạt, ô số hai cột có mũi tên so kỳ trước, báo cáo ngày như tờ biên lai.",
+   "hoc": "Một lớp thẻ là đủ. Con số nào cũng nên có so sánh, chưa có kỳ trước thì đừng vẽ mũi tên.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/dt-kieu-momo-tong-quan/ghep-1.jpg",
+     "w": 1800,
+     "h": 1311
+    },
+    {
+     "k": "ghep",
+     "f": "anh/dt-kieu-momo-tong-quan/ghep-2.jpg",
+     "w": 1800,
+     "h": 1311
+    },
+    {
+     "k": "ghep",
+     "f": "anh/dt-kieu-momo-tong-quan/ghep-3.jpg",
+     "w": 1800,
+     "h": 1311
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "dt-kieu-momo-man-khac",
+   "nhom": "Dien thoai",
+   "ten": "Kiểu MoMo cho sáu màn còn lại",
+   "loi": [],
+   "xau": "Các phần của màn giấu sau một ô thả xuống; số tiền dài bị cắt.",
+   "sua": "Hàng icon màu để chuyển mục; số dài có hàng riêng.",
+   "hoc": "Đường đi giữa các phần phải nhìn thấy được, đừng giấu trong danh sách thả xuống.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/dt-kieu-momo-man-khac/ghep-1.jpg",
+     "w": 1800,
+     "h": 778
+    },
+    {
+     "k": "ghep",
+     "f": "anh/dt-kieu-momo-man-khac/ghep-2.jpg",
+     "w": 1800,
+     "h": 778
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "tb-dot-mot",
+   "nhom": "May tinh bang",
+   "ten": "Chiến dịch, Hộp thư, Khách hàng, Theo dõi",
+   "loi": [
+    {
+     "gio": "24/12 18:56",
+     "loai": "dặn",
+     "loi": "cả giao diện UI UX mobile tablet nữa nhé."
+    }
+   ],
+   "xau": "Máy tính bảng dùng menu ba gạch của điện thoại; chi tiết chèn giữa trang; tab chỉ còn icon không chữ.",
+   "sua": "Thanh bên thành cột icon có tên, danh sách và chi tiết đứng cạnh nhau, tab có chữ.",
+   "hoc": "Máy tính bảng là một cỡ riêng, phải soi ở 768, 820 và 1024.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/tb-dot-mot/ghep-1.jpg",
+     "w": 1656,
+     "h": 1174
+    },
+    {
+     "k": "ghep",
+     "f": "anh/tb-dot-mot/ghep-2.jpg",
+     "w": 1656,
+     "h": 1174
+    },
+    {
+     "k": "ghep",
+     "f": "anh/tb-dot-mot/ghep-3.jpg",
+     "w": 1760,
+     "h": 1330
+    },
+    {
+     "k": "ghep",
+     "f": "anh/tb-dot-mot/ghep-4.jpg",
+     "w": 1656,
+     "h": 1174
+    },
+    {
+     "k": "ghep",
+     "f": "anh/tb-dot-mot/ghep-5.jpg",
+     "w": 1800,
+     "h": 762
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "tb-dot-hai",
+   "nhom": "May tinh bang",
+   "ten": "Bản đồ liên hệ và Bán chạy ở 768",
+   "loi": [],
+   "xau": "Bản đồ liên hệ chỉ còn danh sách một cột; Bán chạy có ba hàng nút lọc rồi tới dãy ô ảnh trống.",
+   "sua": "Hai cột có đường nối; nút lọc gọn lại, hoạ tiết lên cao hơn.",
+   "hoc": "Hàng lọc không được cao hơn nội dung mà nó lọc.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/tb-dot-hai/ghep-1.jpg",
+     "w": 1620,
+     "h": 1118
+    },
+    {
+     "k": "ghep",
+     "f": "anh/tb-dot-hai/ghep-2.jpg",
+     "w": 1620,
+     "h": 1118
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "mo-tin",
+   "nhom": "Muot",
+   "ten": "Chạm mở tin trên điện thoại",
+   "loi": [
+    {
+     "gio": "25/12 09:17",
+     "loai": "chê",
+     "loi": "Tối ưu độ Mượt cực mượt đối với cả pc lẫn mobile app"
+    }
+   ],
+   "xau": "Chạm vào tin thì từng mảng màn hình biến mất rồi hiện lại.",
+   "sua": "Tấm chi tiết trượt lên một mạch; bộ nhớ lớp hình đo được giảm từ 15,2 xuống 6,9.",
+   "hoc": "Giật trên điện thoại thường do quá nhiều lớp hình. Bỏ will-change và hiệu ứng theo cuộn trên thẻ.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/mo-tin/ghep-1.jpg",
+     "w": 1760,
+     "h": 1032
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "het-giat",
+   "nhom": "Muot",
+   "ten": "Màn tự giật khi tin mới về",
+   "loi": [
+    {
+     "gio": "25/12 12:23",
+     "loai": "chê",
+     "loi": "các UI kkhoang vài s hoặc khi tin về hay gì đó ko rõ, là bị giật 1 phát các màn hình như reload"
+    }
+   ],
+   "xau": "Mỗi lần có tin, cả dải trượt và nháy, các khối bên dưới bị đẩy: 16 lần xê dịch trong 40 giây.",
+   "sua": "Chỉ đúng một ô đổi nội dung, tin mới chờ sau nút \"tin mới\"; đo lại còn 0 lần.",
+   "hoc": "Dữ liệu tự về không được đẩy thứ người dùng đang đọc.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/het-giat/ghep-1.jpg",
+     "w": 960,
+     "h": 1140
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "sat-mep",
+   "nhom": "Muot",
+   "ten": "Lỗi sát mép và khung trang",
+   "loi": [
+    {
+     "gio": "25/12 04:40",
+     "loai": "chê",
+     "loi": "lỗi ui sát mép"
+    },
+    {
+     "gio": "25/12 12:21",
+     "loai": "chê",
+     "loi": "ui sát lề quá nè"
+    }
+   ],
+   "xau": "Chữ và thẻ dính sát mép trái của khung ở vài màn.",
+   "sua": "Một khung lề chung cho mọi trang, ở mọi cỡ.",
+   "hoc": "Lề do khung chung quyết định, từng màn không tự đặt.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/sat-mep/sau-1.jpg",
+     "w": 1800,
+     "h": 938
+    },
+    {
+     "k": "sau",
+     "f": "anh/sat-mep/sau-2.jpg",
+     "w": 390,
+     "h": 844
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "ban-chay-dot-pha",
+   "nhom": "Chi co sau",
+   "ten": "Bán chạy: tương tác Kho sống",
+   "loi": [
+    {
+     "gio": "24/12 19:06",
+     "loai": "khen",
+     "loi": "các chỗ tương tác này rất wow nè. CẦN THÊM NHỮNG CHỖ TẠO CẢM GIÁC ĐỘT PHÁ NHƯ VẬY NỮA…"
+    }
+   ],
+   "xau": "",
+   "sua": "Hàng gom theo shop, chạm vào là các shop liên quan sáng lên, đặt hai shop cạnh nhau để so.",
+   "hoc": "Tương tác được khen là loại giúp thấy quan hệ giữa các thứ, không phải hiệu ứng trang trí.",
+   "dl": "thử và thật (ảnh hàng công khai)",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/ban-chay-dot-pha/sau-1.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-chay-dot-pha/sau-2.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-chay-dot-pha/sau-3.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-chay-dot-pha/sau-4.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-chay-dot-pha/sau-5.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-chay-dot-pha/sau-6.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-chay-dot-pha/sau-7.jpg",
+     "w": 1800,
+     "h": 1256
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-chay-dot-pha/sau-8.jpg",
+     "w": 1800,
+     "h": 1260
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "tuong-tac-wow",
+   "nhom": "Chi co sau",
+   "ten": "Sáu tương tác lớn",
+   "loi": [
+    {
+     "gio": "24/12 20:46",
+     "loai": "khen",
+     "loi": "tôi cảm thấy các animation của mình rất là chuyên nghiệp và rất là quao…"
+    }
+   ],
+   "xau": "",
+   "sua": "Dòng sông mùa, vòng năm, sóng tin lan giữa các nước, hàng mới lên kệ, cuộc săn tin.",
+   "hoc": "Mỗi chuyển động trả lời một câu hỏi: khi nào, ở đâu, ai trước.",
+   "dl": "thử và thật (số công khai)",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/tuong-tac-wow/sau-1.jpg",
+     "w": 1280,
+     "h": 890
+    },
+    {
+     "k": "sau",
+     "f": "anh/tuong-tac-wow/sau-2.jpg",
+     "w": 1280,
+     "h": 790
+    },
+    {
+     "k": "sau",
+     "f": "anh/tuong-tac-wow/sau-3.jpg",
+     "w": 1280,
+     "h": 660
+    },
+    {
+     "k": "sau",
+     "f": "anh/tuong-tac-wow/sau-4.jpg",
+     "w": 1280,
+     "h": 780
+    },
+    {
+     "k": "sau",
+     "f": "anh/tuong-tac-wow/sau-5.jpg",
+     "w": 1280,
+     "h": 800
+    },
+    {
+     "k": "sau",
+     "f": "anh/tuong-tac-wow/sau-6.jpg",
+     "w": 1280,
+     "h": 660
+    },
+    {
+     "k": "sau",
+     "f": "anh/tuong-tac-wow/sau-7.jpg",
+     "w": 1280,
+     "h": 780
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "phong-y-tuong",
+   "nhom": "Chi co sau",
+   "ten": "Phòng ý tưởng",
+   "loi": [],
+   "xau": "",
+   "sua": "Ý tưởng là bìa tạp chí, đấu loại từng cặp, giá áo treo sản phẩm.",
+   "hoc": "Ý tưởng thiết kế thì cho xem thiết kế.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/phong-y-tuong/sau-1.jpg",
+     "w": 1440,
+     "h": 1865
+    },
+    {
+     "k": "sau",
+     "f": "anh/phong-y-tuong/sau-2.jpg",
+     "w": 1800,
+     "h": 378
+    },
+    {
+     "k": "sau",
+     "f": "anh/phong-y-tuong/sau-3.jpg",
+     "w": 1800,
+     "h": 1086
+    },
+    {
+     "k": "sau",
+     "f": "anh/phong-y-tuong/sau-4.jpg",
+     "w": 1616,
+     "h": 972
+    },
+    {
+     "k": "sau",
+     "f": "anh/phong-y-tuong/sau-5.jpg",
+     "w": 780,
+     "h": 4772
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "ban-do-gia",
+   "nhom": "Chi co sau",
+   "ten": "Bản đồ giá",
+   "loi": [],
+   "xau": "",
+   "sua": "Mỗi sản phẩm là một ô trên cột giá, thước \"Bạn\" kéo được.",
+   "hoc": "Biểu đồ dựng từ chính ảnh hàng thì vừa là số vừa là hàng.",
+   "dl": "thật (giá công khai)",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/ban-do-gia/sau-1.jpg",
+     "w": 1280,
+     "h": 944
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-do-gia/sau-2.jpg",
+     "w": 1280,
+     "h": 1019
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-do-gia/sau-3.jpg",
+     "w": 1280,
+     "h": 1019
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-do-gia/sau-4.jpg",
+     "w": 1440,
+     "h": 959
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-do-gia/sau-5.jpg",
+     "w": 780,
+     "h": 2396
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "ban-duoc-that",
+   "nhom": "Chi co sau",
+   "ten": "Bán được thật",
+   "loi": [],
+   "xau": "",
+   "sua": "Mẫu leo hạng như leo bục, ba mức chắc ghi rõ độ đúng.",
+   "hoc": "Ước lượng thì phải hiện độ đúng ngay cạnh.",
+   "dl": "thật (thứ hạng công khai)",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/ban-duoc-that/sau-1.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-duoc-that/sau-2.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-duoc-that/sau-3.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-duoc-that/sau-4.jpg",
+     "w": 1025,
+     "h": 1475
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-duoc-that/sau-5.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-duoc-that/sau-6.jpg",
+     "w": 780,
+     "h": 1688
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-duoc-that/sau-7.jpg",
+     "w": 780,
+     "h": 1688
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "ho-so-shop",
+   "nhom": "Chi co sau",
+   "ten": "Hồ sơ shop",
+   "loi": [],
+   "xau": "",
+   "sua": "Câu kết luận về shop, kệ hàng mới từng tuần, điều học được.",
+   "hoc": "Hồ sơ mở đầu bằng một nhận định, không phải bằng bảng thông tin.",
+   "dl": "thật (shop công khai)",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/ho-so-shop/sau-1.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/ho-so-shop/sau-2.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/ho-so-shop/sau-3.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/ho-so-shop/sau-4.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/ho-so-shop/sau-5.jpg",
+     "w": 780,
+     "h": 1688
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "ho-so-trend",
+   "nhom": "Chi co sau",
+   "ten": "Hồ sơ trend",
+   "loi": [],
+   "xau": "",
+   "sua": "Bôi đen một từ là mở hồ sơ; đường quan tâm, hàng, shop, nơi lan.",
+   "hoc": "Cho phép đi sâu từ bất cứ đâu người dùng thấy tò mò.",
+   "dl": "thật (số công khai)",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/ho-so-trend/sau-1.jpg",
+     "w": 1440,
+     "h": 1981
+    },
+    {
+     "k": "sau",
+     "f": "anh/ho-so-trend/sau-2.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/ho-so-trend/sau-3.jpg",
+     "w": 1440,
+     "h": 1981
+    },
+    {
+     "k": "sau",
+     "f": "anh/ho-so-trend/sau-4.jpg",
+     "w": 780,
+     "h": 6604
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "thoi-tiet",
+   "nhom": "Chi co sau",
+   "ten": "Bão trend",
+   "loi": [],
+   "xau": "",
+   "sua": "Dịp lễ thành cơn bão trên bản đồ thời gian: đã qua, làm ngay, còn xa.",
+   "hoc": "Một ẩn dụ mạnh, dùng xuyên suốt cả màn, thay cho nhiều biểu đồ rời.",
+   "dl": "thử và app thật",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/thoi-tiet/sau-1.jpg",
+     "w": 1280,
+     "h": 860
+    },
+    {
+     "k": "sau",
+     "f": "anh/thoi-tiet/sau-2.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/thoi-tiet/sau-3.jpg",
+     "w": 1025,
+     "h": 1475
+    },
+    {
+     "k": "sau",
+     "f": "anh/thoi-tiet/sau-4.jpg",
+     "w": 780,
+     "h": 1688
+    },
+    {
+     "k": "sau",
+     "f": "anh/thoi-tiet/sau-5.jpg",
+     "w": 1800,
+     "h": 1125
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "ke-hoach-90-ngay",
+   "nhom": "Chi co sau",
+   "ten": "Kế hoạch 90 ngày",
+   "loi": [],
+   "xau": "",
+   "sua": "Lưới tuần có miếng thêu theo chủ đề, ghi vì sao đổi lịch.",
+   "hoc": "Máy tự xếp thì phải nói lý do từng lần đổi.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/ke-hoach-90-ngay/sau-1.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/ke-hoach-90-ngay/sau-2.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/ke-hoach-90-ngay/sau-3.jpg",
+     "w": 820,
+     "h": 1100
+    },
+    {
+     "k": "sau",
+     "f": "anh/ke-hoach-90-ngay/sau-4.jpg",
+     "w": 390,
+     "h": 844
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "trend-ra-tien",
+   "nhom": "Chi co sau",
+   "ten": "Trend ra tiền",
+   "loi": [],
+   "xau": "",
+   "sua": "Phễu ngang từ bài đăng tới tiền cho từng trend; chưa đăng bài thì nói thẳng.",
+   "hoc": "Trạng thái chưa có dữ liệu cũng là một màn phải vẽ.",
+   "dl": "thử và app thật",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/trend-ra-tien/sau-1.jpg",
+     "w": 1440,
+     "h": 1036
+    },
+    {
+     "k": "sau",
+     "f": "anh/trend-ra-tien/sau-2.jpg",
+     "w": 1440,
+     "h": 1036
+    },
+    {
+     "k": "sau",
+     "f": "anh/trend-ra-tien/sau-3.jpg",
+     "w": 1440,
+     "h": 1036
+    },
+    {
+     "k": "sau",
+     "f": "anh/trend-ra-tien/sau-4.jpg",
+     "w": 1440,
+     "h": 1036
+    },
+    {
+     "k": "sau",
+     "f": "anh/trend-ra-tien/sau-5.jpg",
+     "w": 1280,
+     "h": 936
+    },
+    {
+     "k": "sau",
+     "f": "anh/trend-ra-tien/sau-6.jpg",
+     "w": 390,
+     "h": 1375
+    },
+    {
+     "k": "sau",
+     "f": "anh/trend-ra-tien/sau-7.jpg",
+     "w": 1800,
+     "h": 1125
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "vong-van-hanh",
+   "nhom": "Chi co sau",
+   "ten": "Vòng vận hành",
+   "loi": [],
+   "xau": "",
+   "sua": "Vòng khép kín từ săn tin tới rút bài học, chỗ đứt hiện đỏ.",
+   "hoc": "Hệ thống nhiều bước thì chỉ rõ chỗ đang nghẽn.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/vong-van-hanh/sau-1.jpg",
+     "w": 1440,
+     "h": 1000
+    },
+    {
+     "k": "sau",
+     "f": "anh/vong-van-hanh/sau-2.jpg",
+     "w": 1440,
+     "h": 1000
+    },
+    {
+     "k": "sau",
+     "f": "anh/vong-van-hanh/sau-3.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/vong-van-hanh/sau-4.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/vong-van-hanh/sau-5.jpg",
+     "w": 1100,
+     "h": 1000
+    },
+    {
+     "k": "sau",
+     "f": "anh/vong-van-hanh/sau-6.jpg",
+     "w": 1280,
+     "h": 2000
+    },
+    {
+     "k": "sau",
+     "f": "anh/vong-van-hanh/sau-7.jpg",
+     "w": 780,
+     "h": 5200
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "hop-cong-ty",
+   "nhom": "Chi co sau",
+   "ten": "Họp công ty, đồng nghiệp, sổ tay phòng",
+   "loi": [],
+   "xau": "",
+   "sua": "Đề xuất có phiếu và chân dung người bỏ phiếu.",
+   "hoc": "Nhân sự luôn có mặt, tên đứng trước.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/hop-cong-ty/sau-1.jpg",
+     "w": 1440,
+     "h": 1900
+    },
+    {
+     "k": "sau",
+     "f": "anh/hop-cong-ty/sau-2.jpg",
+     "w": 1440,
+     "h": 1700
+    },
+    {
+     "k": "sau",
+     "f": "anh/hop-cong-ty/sau-3.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/hop-cong-ty/sau-4.jpg",
+     "w": 1440,
+     "h": 800
+    },
+    {
+     "k": "sau",
+     "f": "anh/hop-cong-ty/sau-5.jpg",
+     "w": 1440,
+     "h": 1520
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "quang-cao-meta",
+   "nhom": "Chi co sau",
+   "ten": "Trung tâm quảng cáo Meta",
+   "loi": [],
+   "xau": "",
+   "sua": "Kết luận trên cùng, chiến dịch lỗ màu đỏ, đường tiền so ngân sách.",
+   "hoc": "Màu đỏ, xanh chỉ dành cho lời lỗ thật.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/quang-cao-meta/sau-1.jpg",
+     "w": 1440,
+     "h": 1535
+    },
+    {
+     "k": "sau",
+     "f": "anh/quang-cao-meta/sau-2.jpg",
+     "w": 1440,
+     "h": 1422
+    },
+    {
+     "k": "sau",
+     "f": "anh/quang-cao-meta/sau-3.jpg",
+     "w": 1440,
+     "h": 1356
+    },
+    {
+     "k": "sau",
+     "f": "anh/quang-cao-meta/sau-4.jpg",
+     "w": 390,
+     "h": 2634
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "tim-nhanh",
+   "nhom": "Chi co sau",
+   "ten": "Tìm nhanh",
+   "loi": [],
+   "xau": "",
+   "sua": "Kết quả có ảnh, gõ sai vẫn ra.",
+   "hoc": "Tìm hàng thì kết quả phải là ảnh.",
+   "dl": "thật (ảnh hàng công khai)",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/tim-nhanh/sau-1.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/tim-nhanh/sau-2.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/tim-nhanh/sau-3.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/tim-nhanh/sau-4.jpg",
+     "w": 390,
+     "h": 844
+    },
+    {
+     "k": "sau",
+     "f": "anh/tim-nhanh/sau-5.jpg",
+     "w": 390,
+     "h": 844
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "tua-lai",
+   "nhom": "Chi co sau",
+   "ten": "Tua lại bài viết",
+   "loi": [],
+   "xau": "",
+   "sua": "Kéo thanh thời gian để xem ai sửa chữ nào.",
+   "hoc": "Lịch sử sửa thì cho tua, không liệt kê.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/tua-lai/sau-1.jpg",
+     "w": 1800,
+     "h": 1012
+    },
+    {
+     "k": "sau",
+     "f": "anh/tua-lai/sau-2.jpg",
+     "w": 780,
+     "h": 1560
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "tuong-dien-thoai",
+   "nhom": "Chi co sau",
+   "ten": "Tường điện thoại",
+   "loi": [],
+   "xau": "",
+   "sua": "Mười hai story chạy cùng lúc trong khung điện thoại, có mắt nhìn của khách.",
+   "hoc": "Xem bài đúng chỗ khách sẽ thấy nó.",
+   "dl": "thử và app thật",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/tuong-dien-thoai/sau-1.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/tuong-dien-thoai/sau-2.jpg",
+     "w": 1800,
+     "h": 1012
+    },
+    {
+     "k": "sau",
+     "f": "anh/tuong-dien-thoai/sau-3.jpg",
+     "w": 1800,
+     "h": 1125
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "gop-mat",
+   "nhom": "Chi co sau",
+   "ten": "Góp mặt",
+   "loi": [],
+   "xau": "",
+   "sua": "Câu hỏi thật bên trái, câu trả lời soạn sẵn, nút chép và đăng.",
+   "hoc": "Một việc ở giữa, hàng chờ bên cạnh: dùng lại được cho mọi màn xử lý từng mục.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/gop-mat/sau-1.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/gop-mat/sau-2.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/gop-mat/sau-3.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/gop-mat/sau-4.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/gop-mat/sau-5.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/gop-mat/sau-6.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/gop-mat/sau-7.jpg",
+     "w": 390,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/gop-mat/sau-8.jpg",
+     "w": 780,
+     "h": 844
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "soi-shop",
+   "nhom": "Chi co sau",
+   "ten": "Soi shop và Bộ sưu tập kế tiếp",
+   "loi": [],
+   "xau": "",
+   "sua": "Trang công khai cho người bán, kết thúc bằng sáu mẫu gợi ý.",
+   "hoc": "Kết thúc bằng thứ dùng được ngay.",
+   "dl": "thật (shop công khai) và mẫu minh họa",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/soi-shop/sau-1.jpg",
+     "w": 1800,
+     "h": 3627
+    },
+    {
+     "k": "sau",
+     "f": "anh/soi-shop/sau-2.jpg",
+     "w": 585,
+     "h": 6066
+    },
+    {
+     "k": "sau",
+     "f": "anh/soi-shop/sau-3.jpg",
+     "w": 1800,
+     "h": 1871
+    },
+    {
+     "k": "sau",
+     "f": "anh/soi-shop/sau-4.jpg",
+     "w": 1134,
+     "h": 1643
+    },
+    {
+     "k": "sau",
+     "f": "anh/soi-shop/sau-5.jpg",
+     "w": 716,
+     "h": 4230
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "ban-do-tin",
+   "nhom": "Chi co sau",
+   "ten": "Bản đồ tin thế giới",
+   "loi": [],
+   "xau": "",
+   "sua": "Chữ cái và miếng thêu trên từng nước, cờ và số tin.",
+   "hoc": "Bản đồ cần có thứ để bấm ở mỗi nước, không chỉ tô màu.",
+   "dl": "app thật (tin công khai)",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/ban-do-tin/sau-1.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/ban-do-tin/sau-2.jpg",
+     "w": 1800,
+     "h": 1125
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "seo",
+   "nhom": "Chi co sau",
+   "ten": "SEO website, AI tools, Câu hỏi",
+   "loi": [],
+   "xau": "",
+   "sua": "Điểm từng chủ đề tách thành năm thanh; câu hỏi trả lời bằng ô ủng hộ, ngược lại, chưa rõ.",
+   "hoc": "Điểm tổng phải bẻ ra được để người dùng tin.",
+   "dl": "app thật",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/seo/sau-1.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/seo/sau-2.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/seo/sau-3.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/seo/sau-4.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/seo/sau-5.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/seo/sau-6.jpg",
+     "w": 1800,
+     "h": 1125
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "mau-thong-bao",
+   "nhom": "Chi co sau",
+   "ten": "Mẫu thông báo và chuông",
+   "loi": [],
+   "xau": "",
+   "sua": "Thông báo có hình, việc cần làm và nút tới đúng chỗ.",
+   "hoc": "Mẫu tin gửi ra ngoài thì cho xem trước khi gửi thật.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/mau-thong-bao/sau-1.jpg",
+     "w": 1800,
+     "h": 1133
+    },
+    {
+     "k": "sau",
+     "f": "anh/mau-thong-bao/sau-2.jpg",
+     "w": 1800,
+     "h": 696
+    },
+    {
+     "k": "sau",
+     "f": "anh/mau-thong-bao/sau-3.jpg",
+     "w": 1800,
+     "h": 1016
+    },
+    {
+     "k": "sau",
+     "f": "anh/mau-thong-bao/sau-4.jpg",
+     "w": 1800,
+     "h": 717
+    },
+    {
+     "k": "sau",
+     "f": "anh/mau-thong-bao/sau-5.jpg",
+     "w": 1800,
+     "h": 878
+    },
+    {
+     "k": "sau",
+     "f": "anh/mau-thong-bao/sau-6.jpg",
+     "w": 1440,
+     "h": 900
+    },
+    {
+     "k": "sau",
+     "f": "anh/mau-thong-bao/sau-7.jpg",
+     "w": 780,
+     "h": 1688
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "nhan-su-chien-dich",
+   "nhom": "Chi co sau",
+   "ten": "Việc từng người, Chiến dịch",
+   "loi": [],
+   "xau": "",
+   "sua": "Chân dung, việc đang giữ và thanh tiến độ; chiến dịch mở đầu bằng kế hoạch nên làm tới.",
+   "hoc": "Màn chưa có gì đang chạy thì đưa bước kế tiếp lên.",
+   "dl": "app thật",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/nhan-su-chien-dich/sau-1.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/nhan-su-chien-dich/sau-2.jpg",
+     "w": 1800,
+     "h": 1125
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "dong-ho-dinh-song",
+   "nhom": "Chi co sau",
+   "ten": "Đồng hồ đỉnh sóng, hồ sơ mùa",
+   "loi": [],
+   "xau": "",
+   "sua": "Vòng đếm ngày tới lúc nên bắt đầu, màu theo giai đoạn.",
+   "hoc": "Thời hạn thì vẽ thành đồng hồ, đừng viết ngày.",
+   "dl": "thật và thử",
+   "anh": [
+    {
+     "k": "sau",
+     "f": "anh/dong-ho-dinh-song/sau-1.jpg",
+     "w": 1128,
+     "h": 664
+    },
+    {
+     "k": "sau",
+     "f": "anh/dong-ho-dinh-song/sau-2.jpg",
+     "w": 1440,
+     "h": 2600
+    }
+   ],
+   "du": false
+  },
+  {
+   "id": "nhan-su-3d",
+   "nhom": "Ngoai giao dien",
+   "ten": "Nhân sự 3D: gương mặt",
+   "loi": [],
+   "xau": "Da xám, mặt cứng, bàn tay thô.",
+   "sua": "Sửa tỉ lệ mặt, da, tóc, tay; ánh sáng ấm hơn.",
+   "hoc": "So cùng góc máy, cùng ánh sáng, nhìn cả bàn tay và sau gáy.",
+   "dl": "nhân vật dựng bằng máy",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/nhan-su-3d/ghep-1.jpg",
+     "w": 1800,
+     "h": 1148
+    },
+    {
+     "k": "ghep",
+     "f": "anh/nhan-su-3d/ghep-2.jpg",
+     "w": 1800,
+     "h": 2786
+    },
+    {
+     "k": "ghep",
+     "f": "anh/nhan-su-3d/ghep-3.jpg",
+     "w": 1800,
+     "h": 2786
+    },
+    {
+     "k": "ghep",
+     "f": "anh/nhan-su-3d/ghep-4.jpg",
+     "w": 1800,
+     "h": 2786
+    },
+    {
+     "k": "ghep",
+     "f": "anh/nhan-su-3d/ghep-5.jpg",
+     "w": 1800,
+     "h": 2786
+    },
+    {
+     "k": "truoc",
+     "f": "anh/nhan-su-3d/truoc-1.jpg",
+     "w": 1800,
+     "h": 774
+    },
+    {
+     "k": "truoc",
+     "f": "anh/nhan-su-3d/truoc-2.jpg",
+     "w": 1616,
+     "h": 3458
+    },
+    {
+     "k": "sau",
+     "f": "anh/nhan-su-3d/sau-1.jpg",
+     "w": 1800,
+     "h": 774
+    },
+    {
+     "k": "sau",
+     "f": "anh/nhan-su-3d/sau-2.jpg",
+     "w": 1616,
+     "h": 3458
+    },
+    {
+     "k": "sau",
+     "f": "anh/nhan-su-3d/sau-3.jpg",
+     "w": 1616,
+     "h": 2310
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "nhan-su-dua-bai",
+   "nhom": "Ngoai giao dien",
+   "ten": "Nhân sự 3D bước ra đưa bài",
+   "loi": [],
+   "xau": "Nhân vật cao gần hết màn, che ngăn chi tiết đang mở.",
+   "sua": "Thu nhỏ, đứng ở góc dưới cạnh thẻ bài.",
+   "hoc": "Thứ tự bật ra không được che việc người dùng đang làm.",
+   "dl": "thử",
+   "anh": [
+    {
+     "k": "truoc",
+     "f": "anh/nhan-su-dua-bai/truoc-1.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "truoc",
+     "f": "anh/nhan-su-dua-bai/truoc-2.jpg",
+     "w": 780,
+     "h": 1688
+    },
+    {
+     "k": "sau",
+     "f": "anh/nhan-su-dua-bai/sau-1.jpg",
+     "w": 1800,
+     "h": 1125
+    },
+    {
+     "k": "sau",
+     "f": "anh/nhan-su-dua-bai/sau-2.jpg",
+     "w": 780,
+     "h": 1688
+    }
+   ],
+   "du": true
+  },
+  {
+   "id": "hinh-bai",
+   "nhom": "Ngoai giao dien",
+   "ten": "Hình bài tự làm",
+   "loi": [],
+   "xau": "Năm chủ đề dùng chung vài hình minh họa: bắp rang mà vẽ ngọn núi, chim cánh cụt mà vẽ cốc.",
+   "sua": "Hình đúng chủ đề: bắp rang, chim cánh cụt, xương rồng.",
+   "hoc": "Hình sai chủ đề làm hỏng cả bài đúng.",
+   "dl": "bài máy tự làm",
+   "anh": [
+    {
+     "k": "ghep",
+     "f": "anh/hinh-bai/ghep-1.jpg",
+     "w": 1400,
+     "h": 2619
+    },
+    {
+     "k": "ghep",
+     "f": "anh/hinh-bai/ghep-2.jpg",
+     "w": 1400,
+     "h": 978
+    },
+    {
+     "k": "truoc",
+     "f": "anh/hinh-bai/truoc-1.jpg",
+     "w": 1800,
+     "h": 438
+    },
+    {
+     "k": "sau",
+     "f": "anh/hinh-bai/sau-1.jpg",
+     "w": 1800,
+     "h": 438
+    }
+   ],
+   "du": true
+  }
+ ],
+ "rieng": [
+  {
+   "gio": "24/12 18:51",
+   "loi": "tôi giao hết việc kiểm soát thẩm mỹ cho bạn đó…",
+   "nghia": "Quyền thẩm mỹ: tự quyết, không bắt chọn mẫu."
+  },
+  {
+   "gio": "24/12 18:51",
+   "loi": "có UI nào mới trước sau cứ chụp r báo tôi, nếu mất thời gian hay token quá thì cứ đưa UI sau thôi cũng đc",
+   "nghia": "Có màn mới là gửi hình ngay."
+  },
+  {
+   "gio": "24/12 23:05",
+   "loi": "biến giao diện thêu 1 một vài chỗ phù hợp thôi đâu phải đổi hết toàn bộ đâu",
+   "nghia": "Phong cách thêu là gia vị."
+  },
+  {
+   "gio": "24/12 23:20",
+   "loi": "có toát lửa cháy lên hiện liền",
+   "nghia": "Trend vừa nổ thì được hiệu ứng mạnh."
+  },
+  {
+   "gio": "25/12 00:09",
+   "loi": "đừng sài mấy cái card border màu AI này nhé",
+   "nghia": "Màn Shop tiên phong: không viền màu quanh thẻ. Chưa có ảnh sau."
+  },
+  {
+   "gio": "25/12 04:19",
+   "loi": "xem cách tối ưu toàn bộ skill UI UX animation độ tỉ mỉ. cách thể hiện đẹp mắt chuẩn style đẹp dễ nhìn clean gọn của chúng ta",
+   "nghia": "Lời khen chung: sạch, gọn, tỉ mỉ."
+  },
+  {
+   "gio": "25/12 14:24",
+   "loi": "các màn hình UI gì mới của bên inkica markeitng sao ko thấy báo gì hết v",
+   "nghia": "Đừng gộp hình lại chờ báo một lần."
+  },
+  {
+   "gio": "25/12 15:09",
+   "loi": "Nhớ tối ưu performance,, UI UX app nhé",
+   "nghia": "Đẹp phải đi cùng nhanh."
+  }
+ ]
+}
