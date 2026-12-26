@@ -8,6 +8,8 @@ description: "Dùng khi một màn hình web bị chê thô, toàn chữ, rối 
 
 Mục tiêu: nhìn 3 giây là biết điều quan trọng nhất, giàu thông tin mà không rối, có chiều sâu, không giống giao diện AI làm hàng loạt.
 
+**Lỗi vừa bị chê (26/12, 17:52 tới 18:11), soát trước khi giao:** ngăn chi tiết "trắng tươi hai bên rồi bố trí layout gì kỳ vậy" (nội dung co vào giữa, hai bên bỏ trống: chia cột cho kín); "Các card trống trơn, trắng tươi" (thẻ phải có ngữ cảnh, icon và nền có chiều sâu); màn cài đặt "gọn lại và chuyển các icon thành thêu icon".
+
 ## Trình tự
 1. **Đọc đúng bản mã mới nhất** và ghi mã bản. Đọc bộ khung dùng chung trước (thanh công cụ, danh sách thả xuống, đầu khối, ngăn kéo, ảnh đại diện, logo). Phần lớn chỗ thô là chỗ tự vẽ thay vì dùng khung. Rồi tìm ca giống màn đang sửa trong `references/ca-truoc-sau.md`, xem hình trong `anh/`.
 2. **Xem màn thật bằng mắt.** Trang đòi đăng nhập thì dựng app với dữ liệu thử (mục cuối). Chấm từ mã chỉ là phỏng đoán, phải nói rõ.

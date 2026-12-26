@@ -25,7 +25,7 @@ Chuẩn để so là nút của pickleball: `web/src/office3d/player/games/Strok
 - Kỹ năng không dùng được lúc này thì mờ hẳn hoặc ẩn. Pickleball ẩn luôn.
 - Tên cú vừa đánh hiện gần người chơi, nảy lên rồi tan trong 0,7 tới 0,9 giây, không nằm trên vợt hay giữa đường cầu.
 - Không ghi chữ "Đánh", "Giao" đè trong nút; hình là đủ.
-- Vào trò nào thì ô chọn đầu tiên là Inkica Bot, chơi được ngay, không bắt chọn nhân sự. Đánh với bot không có điểm kinh nghiệm (17:18).
+- Vào trò nào thì ô chọn đầu tiên là Inkica Bot, chơi được ngay, không bắt chọn nhân sự. Dùng đúng hình robot thật của app (`web/src/assets/inkica-bot.webp`), không tự vẽ robot khác: 18:11 "UI gì thấy gớm đây? Cái InkicaBot avatar là này". Đánh với bot không có điểm kinh nghiệm (17:18).
 - Nửa phải màn hình cũng là nút Đánh, để mắt nhìn sân mà không phải nhìn nút.
 
 ## Cảm giác chạm (số thật của pickleball)
