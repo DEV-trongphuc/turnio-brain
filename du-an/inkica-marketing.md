@@ -9,6 +9,7 @@
   - Trong dự án Claude "Inkica Agent MKT": `/mnt/project-files/BAN-GIAO.md` là bản gốc.
   - Trên máy của chủ dự án: thư mục `INKICA-HANDOVER`, tệp `BAN-GIAO.md` chỉ đọc, `BAN-GIAO-GHI-O-DAY.md` là chỗ ghi thêm khối ở cuối.
   - Agent không mở được cả hai: xin chủ dự án gói `BAN-GIAO-TAI-LIEU.zip`. Đừng đoán hiện trạng từ kho này.
+- **Bàn giao liên tục:** bật hay tắt xem bảng ở [DOC-TRUOC.md](DOC-TRUOC.md).
 - **Lên bản:** kiểm đạt là lên và bật, có sao lưu và đường lùi. Chỉ một nơi được lên bản tại một thời điểm.
 - **Vào ca trực:** skill `inkica-truc-phong-marketing` (chỉ dùng cho app này).
 

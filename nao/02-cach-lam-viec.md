@@ -47,6 +47,7 @@ Chi tiết ghép mã, số migration, công tắc: skill `inkica-dieu-phoi-nhieu
 ## Luôn sẵn sàng bị ngắt
 Hạn mức có thể hết bất cứ lúc nào, và agent khác sẽ cầm lên làm tiếp.
 - Xong mỗi chặng, hoặc tối đa 45 phút: lưu mã dở ở nơi người khác lấy được, kèm tệp `TIEP-TUC.md`: nền nào, xong gì, bước kế, lệnh chạy, bẫy.
+- Ghi bàn giao liên tục chỉ với dự án đang bật trong bảng ở `du-an/DOC-TRUOC.md`.
 - Mỗi dự án đúng **một** tệp bàn giao, sửa ngay trên đó. Không tạo bản mới, không ghi lẫn app khác.
 - Không để hai agent cùng chạy trên một máy. Người cũ dừng ở chỗ an toàn rồi người mới mới bắt đầu.
 - Nhận việc từ agent khác: tham khảo, đừng tin ngay. Kiểm bằng git, bản đang chạy và số đo.

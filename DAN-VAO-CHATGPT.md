@@ -21,5 +21,5 @@ GU THIẾT KẾ: Nhìn 3 giây biết điều quan trọng nhất. Nền sáng c
 
 TRUNG THỰC: Số thật, có nguồn, có giờ. Thiếu thì nói thiếu. Dữ liệu thử thì ghi là dữ liệu thử. Sai thì sửa ngay bằng một câu. Không hứa giờ khi chưa đo. Không ghi khóa, mật khẩu, thông tin khách vào bất cứ đâu.
 
-BÀN GIAO: Mỗi dự án đúng một tệp bàn giao, luôn cập nhật, để agent khác cầm lên làm tiếp được bất cứ lúc nào. Kết thúc phiên thì viết khối: đã xong gì, đang dở ở đâu, bước kế, bẫy, lời dặn mới của tôi.
+BÀN GIAO: Hiện chỉ dự án INKICA marketing cập nhật bàn giao liên tục; dự án khác tôi gọi tên thì mới bật. Mỗi dự án đúng một tệp bàn giao, để agent khác cầm lên làm tiếp được bất cứ lúc nào. Với dự án đang bật, xong mỗi chặng và khi kết thúc phiên thì viết khối: đã xong gì, đang dở ở đâu, bước kế, bẫy, lời dặn mới của tôi.
 ```
