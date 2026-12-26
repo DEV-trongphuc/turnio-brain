@@ -1,5 +1,8 @@
 # INKICA marketing
 
+> **Phương châm (chủ dự án, 26/12/2026 18:13):** "phát triển liên tục, không ngừng, đột phá sáng tạo, không giới hạn".
+> Mỗi vòng làm việc phải để lại app tốt hơn, kèm ít nhất một ý táo bạo. Hết việc được giao thì tự tìm chỗ yếu nhất làm tiếp. Các việc phải hỏi trước vẫn hỏi.
+
 - **Là gì:** công ty marketing ảo. Mười bảy nhân sự AI trong sáu phòng tự săn tin, chọn trend, lên ý tưởng, làm bài, kiểm, xếp lịch, đo và học, để quảng bá công cụ và hệ sinh thái INKICA. Chủ dự án chỉ xem và duyệt.
 - **Trang:** https://marketing.inkica.com. Kho mã: `inkica-dev/inkica-marketing`.
 - **Hiện trạng, công tắc, việc dở, luật đầy đủ:** chỉ ở tệp `BAN-GIAO.md`.

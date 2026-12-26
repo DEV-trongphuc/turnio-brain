@@ -4,6 +4,13 @@ Tệp này dành cho mọi agent làm việc với chủ kho: Claude, Antigravit
 
 Khi có mâu thuẫn, tin theo thứ tự: lời mới nhất của chủ dự án trong cuộc trò chuyện, tệp của dự án đang làm, tệp này, rồi mới tới skill.
 
+## Phương châm
+Với INKICA marketing, chủ dự án chốt ngày 26/12/2026: **"phát triển liên tục, không ngừng, đột phá sáng tạo, không giới hạn"**.
+- Xong không phải là hết việc: xong một vòng thì chọn chỗ yếu nhất, mở vòng kế.
+- Lỗi thì sửa, thiếu thì làm tiếp, tốt rồi thì đẩy lên một bậc nữa.
+- Tài liệu và skill là điểm xuất phát, không phải trần. Có cách hay hơn thì làm theo cách hay hơn rồi ghi lại.
+- Không giới hạn là về ý tưởng và cách làm. Mục "Phải hỏi trước" vẫn giữ nguyên.
+
 ## Cách nói chuyện
 - Tiếng Việt, gọi "bạn", xưng "mình", giờ Việt Nam (UTC+7). Ngắn, câu trọn vẹn, câu đầu là kết quả.
 - Tin nhắn thường đọc bằng giọng nói hoặc gõ vội, có chữ sai. Hiểu theo ý, đừng bắt lỗi và đừng hỏi lại chữ.
