@@ -1,0 +1,111 @@
+{
+ "inkica-dien-thoai-may-tinh-bang": {
+  "SKILL.md": "2e5abd33ff087c3600a4ef08a659d3df1873af099f16d22850de82b4a4a90c40"
+ },
+ "inkica-dieu-phoi-nhieu-luong": {
+  "SKILL.md": "2a869775a3aefa42843d57e460dca478a8997cfeb5b15cb3bb53ecf511a173cd",
+  "scripts/cap-nhat.py": "4d73f9db6db78311d5acadfdbc0dd236c82b8fa78c3efa579a075389b84b6e98"
+ },
+ "inkica-kho-du-lieu-lon": {
+  "SKILL.md": "dde4b43052dc3e459baf15765e9760e9a5c640ae59b447526983fc779cba8dac"
+ },
+ "inkica-lam-dep-man-hinh": {
+  "SKILL.md": "72aa78f42b6cda55ccd4bf097ef1ab59a1d070d69dc18aa141e037670b919d03",
+  "anh/cong-cu-ai.jpg": "hinh",
+  "anh/dau-hieu-som.jpg": "hinh",
+  "anh/dien-thoai-bai-dang.jpg": "hinh",
+  "anh/dien-thoai-o-so.jpg": "hinh",
+  "anh/man-duyet.jpg": "hinh",
+  "anh/mo-tin-giat.jpg": "hinh",
+  "anh/trung-tam-kenh.jpg": "hinh",
+  "ma-mau/__scale.html": "b285bd02c6e657f01f12d512e801fa97da981647b00000b1298c6342a8a6befb",
+  "ma-mau/__scale.tsx": "b88b24795abaef3b56d21330793e21a8a1b2cb81c20d5bb8a49de345791b9c3b",
+  "references/ca-truoc-sau.md": "ca3da4a73b3869636362cbaac99bf1689e038607bebee6eb3f5411f400eabd24",
+  "references/man-toan-chu.md": "714391c5b7fd310693448e077aada9f920e00dbeb8340da878da59f291743f4a",
+  "scripts/audit.js": "7e3d9db29d2100e3ec8bfa24735c06a2e7cae7a6de41b3d2c904d0d6c5deece8",
+  "scripts/chup-va-do.cjs": "30e9187897358ed3db51174e25c87c8a4f3b81e82b4ad72dc8ffaa3ee98fd963",
+  "scripts/do-mo-va-go.cjs": "bec13336937bce3a6c818b78f98944634926a5c6d4269bf6185019aeb7d062cd"
+ },
+ "inkica-loi-theu": {
+  "SKILL.md": "a888762a59af6bfa904441cfd629739d470cbecd628b8686de431936a707482d",
+  "scripts/kiem_tep_theu.py": "039bb6e51c03929b24ab7f2acb723dcf8bebf07e622d40a0f62bb15b4401bd53"
+ },
+ "inkica-mieng-theu-va-logo": {
+  "SKILL.md": "02b05a0a24717a2acc4107abc77077a9ae0909fdc1041030e1ce208c493a4dae",
+  "ma-mau/PatchIcon.tsx": "40a0ee96f02488ffbb38135bf8db19ab069694107a32a77cb9c05e405e23a3d0",
+  "ma-mau/ui-art.mjs": "44fe422c7b54c263dc6cfbf51520ce0fa97b18b1719e8b99a347a027c5958a68",
+  "ma-mau/ui-drawings.mjs": "cf40175be876a4c864a9b59970d5cfe6546c74c40fe693ea008fd64cdf89482f",
+  "scripts/lay-logo.py": "6193da5a2c1478495a94672a0eaa7a8497db575006ece4a2f66f57bde8000bf7"
+ },
+ "inkica-nut-va-hieu-ung-tro-choi": {
+  "SKILL.md": "7c5f77fdd926341d8717921e94387c00644442ac13372b0c432bfbcdc33a2249",
+  "anh/cum-nut-mau.jpg": "hinh",
+  "mau/cum-nut-cau-long.html": "14f854856d6a1f1df6eebfff7894fb841267f4580c3617cc3adfca31aa69477c",
+  "scripts/do-cham.js": "14a63897c52ae2b006cf43585b5ba5a1174935cb8fde502793d584f4c76e406d"
+ },
+ "inkica-quay-clip-choi-game": {
+  "SKILL.md": "ace322acb831317d89b74ec1a7ebb57fffe6908714a295b710e7c1737471ca7b",
+  "anh/clip-tot.mp4": "hinh",
+  "anh/tam-gom-tot.jpg": "hinh",
+  "scripts/dung-phim.mjs": "0a1f66099271f9a9dc43d6417845235a5edf2eb8e8e3c83aadad954634750f5b",
+  "scripts/quay-tay.mjs": "b0c6f5249c89ce5c41ed26a80bce83bd6ed48e5ce68830847954268e96e6bc24",
+  "scripts/quay-tran.mjs": "3d7b6c18fa71dcf0483d673e3f6363cdff74d2e68aa5db92b93fb6b5338d145f",
+  "scripts/serve.mjs": "17f75ca332724abc213eabaa24fdc7d8fea2ad63e9482fe0bed126affe077d29",
+  "scripts/soi-phim.mjs": "34a8e6a9f6cc3ed3b9493755674f33c4a3667e24ae7454c75b7cff5aeb2d8342"
+ },
+ "inkica-san-nguon-du-lieu": {
+  "SKILL.md": "e33ff00399c35ae33732267fb2478f8b7e80b89feae68664dba87d641479f2ac",
+  "references/mo-rong-nguon-bao.md": "14f9cfc66a8966db6df8f594800d48936e87817d108f04feeace79108fd0e3b4",
+  "references/tim-va-cham-shop.md": "e96a4a2b714ff915577cf983cfec9b2d294ca470def838c7da288d6f7859117f",
+  "scripts/bao/hoi-wikidata.py": "62aae177d6ac7a746021c64d65647a46b9b302454dbc4cf003cf57b68f5fb095",
+  "scripts/bao/kiem-bao.py": "4e590b0659c294f66b302db0d53dc24a2dd6c8ce8501c3f7f1dfb9c06e0805f3",
+  "scripts/bao/loc-va-chia-nhip.py": "3b6c2e8f770fcaa6edb8d450081c651358e8e2ba9245e329ff443719ad236a53",
+  "scripts/shop/activity.py": "d5bf61859876c44c265a6bc2551e17a83a59e20805409e630d6a87da55450d25",
+  "scripts/shop/doh_scan.py": "06c697c26b62c74390d63a06c3145352f955822c6f0d2b3d04d53e4614b4952b",
+  "scripts/shop/export_shops.py": "5371dae32004de1e339093459852dd5f2c8367d0e823c872ea3dada950eba8b5",
+  "scripts/shop/probe6.py": "ca4a688d743fa28acba9e2987f8112e8c03d23292cd4dd4207c31efc0581b96e",
+  "scripts/shop/relevance.py": "6fdd3a760e505a99d77db3ed41423158ebc95dbdea547b0f578386f0eba38a6d",
+  "scripts/shop/triage.py": "5bff080b672959f0c6b448a65697b21183f4ea79653f3fcfb7bf39dd65dcac53",
+  "scripts/shop/verify_shops.py": "866847ab8733f47c730d1572991299e5ec5d09884c065bdce4753752240f533f",
+  "scripts/thu-nguon.sh": "a951ea7e025bfe504933e41009561474808435133d33b61256b0d6903167ec5e"
+ },
+ "inkica-toi-uu-toc-do": {
+  "SKILL.md": "ccf83824b6dc28501f61b71a65c18d85958a6b2ca75bdc5f568b6035c67f5fbe",
+  "references/canh-3d.md": "69a3cc3500d673d3047ef136073a9ca08a415c08e3543f9c7c95fb5db05af6ef",
+  "scripts/fps.js": "d01365b8b399d832f92e771ec4f888866e64e3843d593fab057d5c293be31174",
+  "scripts/navtime.js": "8c4c40d95519b0d8215cec1597d298e4163f09a425632fe96d6adad2d6d045dc",
+  "scripts/perf.js": "4f1f1b0efcabe469e6008b4ff840c47fabaebeafff63ca71e057dfc5b2d2f05d"
+ },
+ "inkica-truc-phong-marketing": {
+  "SKILL.md": "b91e3d6a5b2921d0bb0adf91ed089aac2cff1d2c6b0ef88757b144aa4ffd3c31",
+  "references/02-van-hanh.md": "2fdd1285821c4d64b844d37133cc774cdfce2d5bc049962fe78642bc6cf49da5",
+  "references/03-phong-ban.md": "b3a997a7f02d08e99127fa7c36d0ce69d4935e3a7ddb4d8a828aea5607f66e8a"
+ },
+ "inkica-tuong-tac-gay-choang": {
+  "SKILL.md": "78de599e8bbc751b052cee3cec8935563a64ed998fbfa84837b86fc0894f1de6",
+  "ma-mau/dotPainter.ts": "3117c2ba2dc70b4f51d013c135fd58938ebe150e1bc3f9fd82c60a1ecede6a1d",
+  "references/ban-do-lon.md": "b188c725bf852de204d4e61602ddcbdc6a87caabcdb76cf87169fae7ca6a12b9",
+  "scripts/ban-do-lon/chup-tung-buoc.mjs": "86e16eb0d167b371bfd982845221a1c663ff20f6ef395a604e9afc221ec118fd",
+  "scripts/ban-do-lon/kiem-shader.mjs": "44baba4f59ec1288978f7ed6d12dc1ed0864dfa2792b940c6d9b41f3e93e80a1",
+  "scripts/ban-do-lon/trinh-duyet.mjs": "f1ba40c60cf863c01bb3e0e3d317ec0e27317e53b2eb974f10670a406c5de151",
+  "scripts/do-khung-hinh.cjs": "6699f043df9f2b19f40ed8221f283240e1ac9f240dc37e3ad70ae82d3e6e12ac",
+  "scripts/quay-phim.cjs": "bdc432821e1ea0b5a5f666fa25c795c3fb0023f3e61588f3db21ca313532c73c"
+ },
+ "inkica-van-phong-nhieu-nguoi": {
+  "SKILL.md": "7da417533d9d540b2da16ff2d7a880654478ee40109e7a3a8dea207231294c38",
+  "mau/DOC-TRUOC.md": "640457a545c4ea6107c795dea6b1f9d03f934fd20593f8a7bd40473f393c10d9",
+  "mau/ball-link.mjs": "ce1c6904b7d41a75b34bca1b54135085cee6dd808ddafebe5846cd8a7351fdac",
+  "mau/flight.mjs": "38cd222841de93358b0bdb4086388e11b16b3f09c327e8ce758171165e1e1ee6",
+  "mau/load.mjs": "798934026f5413152d2d8ed7b582c5256c9499a23819f3089462a1e540ac96b5",
+  "mau/package-lock.json": "e72506c398eb9903df7b64e1ac011bfb16c622dc8ecd840c2703dbd2edcf135c",
+  "mau/package.json": "4b7d4fa78c2cd44f4af5706dce79fd8ff8ae85a6a89dd67349dea30efe95c9ac",
+  "mau/places.mjs": "c32deb15841014f9fdc8d9c000a288fca714ea0df996da1eebd37bca7b3e7cab",
+  "mau/room-server.mjs": "f37457705214db4eacce023ce5f6dee9e057a685726842cd3b4bff63b98a9c54",
+  "mau/try-ball.mjs": "e23c79b955de6f29a212f23995d9a06449d5142023d5be2c6df3a75d54d8156d",
+  "mau/try-room.mjs": "0c740b4748a1601d7874ddd4a3b672c9fd44b80a6fad1020662eaad06500d91e",
+  "mau/try-voice.mjs": "9a1f0f25a2d6993a6f8d3ec88c25c509bb092b8df9a3b80d2d1f3b75b3ab2f29",
+  "mau/voice.mjs": "24bdcefe86fd3335f814c44b4fd348c4c4504ad972e812a6d11887c12c78de7d",
+  "references/do-tre-va-tro-choi.md": "7e1a6b350262b451bbdd1014e34499de0208cb071d60827888d2721357e2649b",
+  "references/phong-mic-va-khach.md": "95d3f04bbe1b576a24e2840e5af74dc9b3a43b40bbc820fc2d55f7c8bd4b8b03"
+ }
+}

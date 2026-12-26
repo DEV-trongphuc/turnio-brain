@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Cụm nút cầu lông, bản mẫu chạm thử</title>
+<style>
+  /* Bản mẫu chạy một mình. Chép phần .cum và phần script "NÚT"; phần "SÂN GIẢ" chỉ để thấy hiệu ứng */
+  * { box-sizing: border-box; margin: 0 }
+  html, body { height: 100%; overflow: hidden; background: #0d1a1f; font: 600 13px/1.2 system-ui, sans-serif; color: #fff }
+  #san { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none }
+
+  .cum { --to: 88px; --xa: 120px; position: fixed; right: calc(30px + env(safe-area-inset-right)); bottom: calc(26px + env(safe-area-inset-bottom));
+    width: var(--to); height: var(--to); touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent }
+  .nut { --mau: 243 203 126; position: absolute; left: 50%; top: 50%; width: var(--co); height: var(--co); margin: calc(var(--co) / -2); padding: 0; border: 0; background: none; color: rgb(var(--mau));
+    font: inherit; touch-action: none; transform: translate(calc(cos(var(--goc)) * var(--xa)), calc(sin(var(--goc)) * var(--xa) * -1)) }
+  .nut.chinh { --co: var(--to); --xa: 0px; --goc: 0deg }
+  .chinh .than svg { width: 50%; height: 50% }
+  /* Vùng chạm rộng hơn hình 5px mỗi phía, không đè lên nút bên cạnh */
+  .nut::before { content: ''; position: absolute; inset: -5px; border-radius: 50% }
+
+  /* Thân nút: chỉ transform đổi khi chạm. Ấn 70 ms, nhả 260 ms có nảy */
+  /* Kính khói: thấy sân mờ phía sau, viền đồng vàng ấm như Pickleball. Không dùng backdrop-filter, máy yếu sẽ giật */
+  .than { position: absolute; inset: 0; display: grid; place-items: center; border-radius: 50%; will-change: transform;
+    background: radial-gradient(circle at 50% 14%, rgb(58 63 78 / .6), rgb(16 19 27 / .6) 60%);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / .28), inset 0 0 0 1.5px rgb(230 198 124 / .8), 0 3px 10px rgb(6 10 14 / .28);
+    transition: transform 260ms cubic-bezier(.3, 1.9, .5, 1) }
+  .nut[data-an] .than { transform: translateY(4px) scale(.93); transition: transform 70ms ease-out }
+  .than svg { width: 62%; height: 62%; color: #ffe7b4; filter: drop-shadow(0 1px 2px rgb(0 0 0 / .55)); fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round }
+  /* Lớp sáng có sẵn, chỉ đổi opacity: không vẽ lại bóng đổ mỗi khung */
+  .sang { position: absolute; inset: 0; border-radius: 50%; opacity: 0; background: radial-gradient(circle, rgb(var(--mau) / .85), rgb(var(--mau) / .25) 70%); transition: opacity 240ms ease-out; mix-blend-mode: screen }
+  .nut[data-an] .sang { opacity: .8; transition-duration: 40ms }
+  .vong { position: absolute; inset: 0; border-radius: 50%; border: 2.5px solid rgb(var(--mau)); opacity: 0; pointer-events: none }
+  .nut[data-an] .than { color: #fff }
+  .ten { position: absolute; left: 50%; bottom: calc(100% + 5px); transform: translateX(-50%); white-space: nowrap; padding: 3px 8px; border-radius: 9px; text-shadow: 0 1px 3px rgb(0 0 0 / .85); color: #fff; font-size: 13px; pointer-events: none; transition: opacity 400ms }
+  .ten.trai { left: auto; right: calc(100% + 8px); bottom: 50%; transform: translateY(50%) }
+  .cum[data-quen] .ten { opacity: 0 }
+  /* Vòng tròn trong nút, dùng chung cho tụ lực (nút Đánh) và nộ (nút Tuyệt kỹ) */
+  .day-vong { position: absolute; inset: 3px; width: calc(100% - 6px); height: calc(100% - 6px); transform: rotate(-90deg); pointer-events: none; fill: none; stroke-width: 1.9; z-index: 1; transition: transform 260ms cubic-bezier(.3, 1.9, .5, 1) }
+  .nut[data-an] .day-vong { transform: translateY(4px) scale(.93) rotate(-90deg); transition: transform 70ms ease-out }
+  .day-vong circle { stroke: rgb(255 255 255 / .2) }
+  .day-vong circle + circle { stroke-dasharray: 100 120; stroke-dashoffset: 101 }
+  .luc circle + circle { stroke: #ffd98a; transition: stroke-dashoffset 120ms ease-out, stroke 120ms }
+  .nut[data-an] .luc circle + circle { stroke-dashoffset: 0; stroke: #fff6dc; transition: stroke-dashoffset 840ms linear, stroke 840ms ease-in }
+  .no circle + circle { stroke: #ff8a3d; stroke-dashoffset: calc(101 - var(--no, 0) * 101); transition: stroke-dashoffset 300ms ease-out }
+  .no { inset: 11px; width: calc(100% - 22px); height: calc(100% - 22px); stroke-width: 2 }
+  .day { position: absolute; inset: -12px; border-radius: 50%; background: radial-gradient(circle, rgb(255 120 50 / .5) 45%, transparent 70%); opacity: 0; pointer-events: none }
+  .chinh[data-day] .day { opacity: 1; animation: tho 900ms ease-in-out infinite alternate }
+  @keyframes tho { from { opacity: .35; transform: scale(.96) } to { opacity: .9; transform: scale(1.05) } }
+  #loi { position: fixed; left: 0; top: 0; font: 800 26px/1 system-ui, sans-serif; text-shadow: 0 2px 8px rgb(0 0 0 / .6); opacity: 0; pointer-events: none; will-change: transform, opacity }
+  @media (prefers-reduced-motion: reduce) { .than, .sang { transition-duration: 1ms !important } .chinh[data-day] .day { animation: none } }
+</style>
+<canvas id="san"></canvas>
+<b id="loi"></b>
+<div class="cum" id="cum">
+  <button class="nut chinh" data-cu="danh" aria-label="Đánh"><i class="day"></i><i class="than"><i class="sang"></i>
+    <svg viewBox="0 0 32 32"><g transform="rotate(38 16 16)"><ellipse cx="16" cy="10" rx="7" ry="8.4"/><path d="M12.4 3.2v13.6M16 1.8v16.4M19.6 3.2v13.6M9.3 7h13.4M9 10.6h14M10 14.2h12" stroke-width="1" opacity=".65"/><path d="M16 18.6v11.6" stroke-width="2.8"/></g></svg></i><svg class="day-vong luc" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.9"/><circle cx="18" cy="18" r="15.9" pathLength="100"/></svg><svg class="day-vong no" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.9"/><circle cx="18" cy="18" r="15.9" pathLength="100"/></svg><i class="vong"></i></button>
+  <!-- Mỗi hình là đường cầu bay qua lưới, nên không cần đọc chữ -->
+  <button class="nut" data-cu="nho" style="--co:56px;--goc:180deg;--mau:125 226 209" aria-label="Bỏ nhỏ"><i class="than"><i class="sang"></i><svg viewBox="0 0 24 24"><path d="M12 21v-8"  opacity=".5"/><path d="M3 15c3-8 8-9 11-4 1.2 2 1.5 4 1.7 7"/><circle cx="15.800" cy="19.500" r="1.500" fill="currentColor"/></svg></i><i class="vong"></i><span class="ten trai">Bỏ nhỏ</span></button>
+  <button class="nut" data-cu="tat" style="--co:56px;--goc:150deg;--mau:142 190 255" aria-label="Tạt"><i class="than"><i class="sang"></i><svg viewBox="0 0 24 24"><path d="M12 21v-7" opacity=".5"/><path d="M3 11.500c6-1.800 11-1.800 17 0"/><path d="m16.800 8 3.700 3.600-4.300 2.700"/><path d="M4 7h5M3 16h4" opacity=".55"/></svg></i><i class="vong"></i><span class="ten trai">Tạt</span></button>
+  <button class="nut" data-cu="dap" style="--co:56px;--goc:118deg;--mau:255 150 92" aria-label="Đập"><i class="than"><i class="sang"></i><svg viewBox="0 0 24 24"><path d="M12 21v-7" opacity=".5"/><path d="M4 4 19.500 17"/><path d="M19.800 11.500V17.300h-6"/><path d="M10 3.500l3 2.500M3.500 9l3 2.500" opacity=".6"/></svg></i><i class="vong"></i><span class="ten trai">Đập</span></button>
+  <button class="nut" data-cu="phong" style="--co:56px;--goc:86deg;--mau:214 178 255" aria-label="Phông"><i class="than"><i class="sang"></i><svg viewBox="0 0 24 24"><path d="M12 21v-6" opacity=".5"/><path d="M3 19C5 1 18 1 20.500 17"/><circle cx="20.700" cy="19" r="1.500" fill="currentColor"/></svg></i><i class="vong"></i><span class="ten">Phông</span></button>
+</div>
+<script>
+/* ===== NÚT ===== Nghe pointerdown (không nghe click: click chờ nhấc tay). Mỗi ngón một mã, nên hai ngón cùng lúc được */
+const cum = document.getElementById('cum');
+const ngon = new Map();
+let no = 0;
+let lanBam = 0;
+function chamNut(nut, e) {
+  nut.setPointerCapture(e.pointerId);
+  ngon.set(e.pointerId, nut);
+  nut.toggleAttribute('data-an', true);
+  // Vòng sáng lan ra: chạy lại từ đầu mỗi lần chạm, bấm dồn vẫn thấy từng cú
+  nut.querySelector('.vong').animate([{ transform: 'scale(1)', opacity: .9 }, { transform: 'scale(1.55)', opacity: 0 }], { duration: 320, easing: 'cubic-bezier(.2,.7,.3,1)' });
+  navigator.vibrate?.(8);
+  if (++lanBam >= 12) cum.toggleAttribute('data-quen', true); // quen tay rồi thì cất tên
+  danh(nut.dataset.cu, e.timeStamp); // trong app: ghi ý định vào trò ngay tại đây, trò đọc ở bước kế tiếp
+}
+const nhaNut = (e) => {
+  const nut = ngon.get(e.pointerId);
+  ngon.delete(e.pointerId);
+  if (nut && ![...ngon.values()].includes(nut)) nut.removeAttribute('data-an');
+};
+for (const nut of cum.querySelectorAll('.nut')) {
+  nut.addEventListener('pointerdown', (e) => { e.preventDefault(); chamNut(nut, e); });
+  for (const k of ['pointerup', 'pointercancel', 'lostpointercapture']) nut.addEventListener(k, nhaNut);
+  nut.addEventListener('contextmenu', (e) => e.preventDefault());
+}
+/** Vòng ngoài là tụ lực, vòng trong là nộ. Nộ đầy thì cả nút Đánh rực lên, cú đánh kế tiếp thành tuyệt kỹ */
+function datNo(x) {
+  no = Math.min(1, x);
+  const d = cum.querySelector('.chinh');
+  d.style.setProperty('--no', no);
+  d.toggleAttribute('data-day', no >= 1);
+}
+
+/* ===== SÂN GIẢ ===== Trong trò thật các con số này đi vào hiệu ứng 3D */
+const CU = {
+  danh: { ten: 'Đánh', mau: '#ffe3a3', bay: 460, cao: 90, day: 3, tia: 8 },
+  phong: { ten: 'Phông', mau: '#d6b2ff', bay: 720, cao: 210, day: 3, tia: 8 },
+  nho: { ten: 'Bỏ nhỏ', mau: '#7de2d1', bay: 620, cao: 62, day: 1.6, tia: 6, ngan: true },
+  tat: { ten: 'Tạt', mau: '#8ebeff', bay: 240, cao: 14, day: 3.5, tia: 10 },
+  tuyet: { ten: 'Tuyệt kỹ!', mau: '#ff7a3d', bay: 150, cao: -34, day: 9, tia: 24, dung: 75, rung: 8, nen: true },
+  dap: { ten: 'Đập!', mau: '#ff965c', bay: 190, cao: -26, day: 6, tia: 18, dung: 45, rung: 5, nen: true },
+};
+const san = document.getElementById('san');
+const ve = san.getContext('2d');
+const loi = document.getElementById('loi');
+let W, H;
+const doCo = () => { const d = Math.min(2, devicePixelRatio); W = innerWidth; H = innerHeight; san.width = W * d; san.height = H * d; ve.setTransform(d, 0, 0, d, 0, 0); };
+doCo(); addEventListener('resize', doCo);
+const dang = [];
+function danh(ma, luc) {
+  if (ma === 'danh' && no >= 1) ma = 'tuyet';
+  const c = CU[ma];
+  dang.push({ c, luc: performance.now(), hat: Array.from({ length: c.tia }, (_, i) => [(i / c.tia) * 6.283 + Math.random() * .4, .6 + Math.random() * .6]) });
+  if (dang.length > 6) dang.shift();
+  datNo(ma === 'tuyet' ? 0 : no + .125);
+  loi.textContent = c.ten; loi.style.color = c.mau;
+  const [x, y] = [W * .3, H * .5];
+  loi.animate([{ transform: `translate(${x}px,${y}px) scale(.6)`, opacity: 0 }, { transform: `translate(${x}px,${y - 14}px) scale(1.08)`, opacity: 1, offset: .18 }, { transform: `translate(${x}px,${y - 18}px) scale(1)`, opacity: 1, offset: .6 }, { transform: `translate(${x}px,${y - 30}px) scale(1)`, opacity: 0 }], { duration: 700, easing: 'ease-out' });
+}
+function khung(t) {
+  requestAnimationFrame(khung);
+  const nen = ve.createLinearGradient(0, 0, 0, H); nen.addColorStop(0, '#16303a'); nen.addColorStop(.42, '#1d4a4c'); nen.addColorStop(.43, '#1f6b52'); nen.addColorStop(1, '#134736');
+  let rung = 0;
+  for (const d of dang) if (d.c.rung && t - d.luc < 180) rung = d.c.rung * (1 - (t - d.luc) / 180) * Math.sin(t * .09);
+  ve.save(); ve.translate(rung, rung * .5); ve.fillStyle = nen; ve.fillRect(-9, -9, W + 18, H + 18);
+  ve.strokeStyle = 'rgba(255,255,255,.55)'; ve.lineWidth = 2; ve.beginPath(); ve.moveTo(W * .08, H * .93); ve.lineTo(W * .24, H * .45); ve.lineTo(W * .7, H * .45); ve.lineTo(W * .82, H * .93); ve.closePath(); ve.stroke();
+  ve.fillStyle = 'rgba(255,255,255,.12)'; ve.fillRect(W * .43, H * .4, 3, H * .3);
+  ve.globalCompositeOperation = 'lighter'; ve.lineCap = 'butt';
+  for (const { c, luc, hat } of dang) {
+    const qua = Math.max(0, t - luc - (c.dung ?? 0)); // Đập đứng hình 45 ms ngay lúc chạm
+    const [ax, ay, bx, by] = [W * .24, H * .62, c.ngan ? W * .5 : W * .68, H * .6];
+    const o = (k) => [ax + (bx - ax) * k, ay + (by - ay) * k - 4 * c.cao * k * (1 - k)];
+    const k = qua / c.bay;
+    if (k < 1.5) for (let i = 0; i < 16; i++) { // vệt mảnh dần, tan trong 0,35 giây
+      const [k1, k2] = [k - i * .022, k - (i + 1) * .022];
+      if (k1 > 1 || k2 < 0) continue;
+      ve.strokeStyle = c.mau; ve.globalAlpha = (1 - i / 16) * .8; ve.lineWidth = c.day * (1 - i / 18);
+      ve.beginPath(); ve.moveTo(...o(k1)); ve.lineTo(...o(k2)); ve.stroke();
+    }
+    const s = (t - luc) / 280; // vòng và tia ở chỗ vợt chạm cầu
+    if (s < 1) {
+      ve.globalAlpha = 1 - s; ve.strokeStyle = c.mau; ve.lineWidth = 2.5 * (1 - s) + .5;
+      ve.beginPath(); ve.arc(ax, ay, 8 + 30 * Math.sqrt(s), 0, 7); ve.stroke();
+      for (const [g, v] of hat) { const r = 10 + 46 * v * Math.sqrt(s); ve.lineWidth = 1.6; ve.beginPath(); ve.moveTo(ax + Math.cos(g) * r, ay + Math.sin(g) * r); ve.lineTo(ax + Math.cos(g) * (r + 9 * (1 - s)), ay + Math.sin(g) * (r + 9 * (1 - s))); ve.stroke(); }
+    }
+    const n = (qua - c.bay) / 380; // Đập: sàn loé nơi cầu rơi
+    if (c.nen && n > 0 && n < 1) { ve.globalAlpha = (1 - n) * .8; ve.strokeStyle = c.mau; ve.lineWidth = 3 * (1 - n) + .5; ve.beginPath(); ve.ellipse(bx, by, 14 + 60 * Math.sqrt(n), 5 + 18 * Math.sqrt(n), 0, 0, 7); ve.stroke(); }
+  }
+  ve.globalAlpha = 1; ve.globalCompositeOperation = 'source-over'; ve.restore();
+}
+requestAnimationFrame(khung);
+</script>
+</html>
