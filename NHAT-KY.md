@@ -4,6 +4,7 @@ Mới nhất ở trên. Sửa skill ngay trong kho thì cột "Đổi gì" bắt
 
 | Lúc (giờ VN) | Ai | Đổi gì |
 |---|---|---|
+| 26/12/2026 18:24 | Claude, dự án Inkica Agent MKT | Thêm luật và bảng bật tắt "bàn giao liên tục" ở `du-an/DOC-TRUOC.md`: chỉ INKICA marketing bật |
 | 26/12/2026 18:21 | Claude, dự án Inkica Agent MKT | Chép 13 skill từ bản gốc: mỗi skill mở đầu bằng phương châm của chủ dự án |
 | 26/12/2026 18:15 | Claude, dự án Inkica Agent MKT | Đưa phương châm của chủ dự án cho INKICA marketing lên đầu `AGENTS.md`, thẻ dự án và lời dán ChatGPT |
 | 26/12/2026 18:10 | Claude, dự án Inkica Agent MKT | Dựng bộ não: chín tệp nền, ba thẻ dự án, 13 skill, 78 ca giao diện trước và sau, công cụ kiểm, đồng bộ, cài |

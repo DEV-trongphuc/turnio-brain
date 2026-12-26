@@ -68,5 +68,8 @@ Số liệu thật, có nguồn, có giờ. Thiếu thì nói thiếu. Dữ li�
 | Làm một dự án cụ thể | `du-an/` (đọc `du-an/DOC-TRUOC.md` trước) |
 | Việc có kỹ thuật riêng | `.agents/skills/<tên>/SKILL.md`, mục lục ở `README.md` |
 
+## Bàn giao liên tục
+Trước khi làm một dự án, xem bảng bật tắt ở `du-an/DOC-TRUOC.md`. Dự án đang **bật** thì xong mỗi chặng, tối đa 45 phút, phải ghi vào tệp bàn giao của nó. Dự án đang tắt thì chưa ghi, chủ dự án gọi tên mới bật.
+
 ## Xong việc thì ghi lại
 Bộ não chỉ có ích khi được nuôi. Học được điều dùng lại được thì sửa ngay đúng tệp ở trên và thêm một dòng vào `NHAT-KY.md`. Cách ghi: `nao/09-cach-nuoi-bo-nao.md`. Hiện trạng của từng dự án không ghi ở đây mà ghi ở tệp bàn giao của dự án đó.
