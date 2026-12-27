@@ -31,6 +31,9 @@ Thêm dòng mới ở cuối bảng đúng nhóm. Mỗi dòng: chuyện gì, cá
 | Săn nguồn chỉ đuổi shop mới, bỏ đói shop cũ | Làm mới xoay vòng cả shop cũ đã kiểm khi có mẫu mới và chỉ số mới |
 | Lỗi 502 ở cửa đăng nhập do giữ kết nối lệch Caddy | Căn đúng `keepAliveTimeout` / timeout proxy ngược để không cắt ngang tay |
 | Dịch API sang Rust dễ lọt cache chung hoặc bỏ sót lọc người xem | Bắt buộc giữ nguyên lọc theo người xem (`viewer`) và `Cache-Control: private` |
+| Đọc/grep hàng chục file thô trên kho lớn làm tốn hàng chục nghìn token mỗi phiên | Tra đồ thị AST cục bộ qua **Graphify MCP** (`query_graph`, `affected`, `shortest_path`) trước khi mở file thô; chỉ cập nhật nền theo git/script, không gắn vào hook dừng lượt AI |
+| Định nghĩa phòng ban hardcode ở 4 nơi khác nhau và mọc thêm bảng `*_settings` 1 dòng cho từng tính năng | Giữ 1 nguồn chân lý trong DB (`mkt_departments`, `mkt_staff_profiles`, `mkt_module_settings`) và gom trí nhớ/công việc/nâng cấp về 1 ống thống nhất |
+| Cắm Antigravity/Claude điều phối trực tiếp qua nhiều tool lẻ trả JSON 40k ký tự gây đốt token | Tách phản xạ nội bộ 0-token (Rust/SQL) khỏi não điều phối ngoài; cấp MCP tool nén theo delta (`since_cursor`), đồ thị 1-hop (`query_org_graph`) và gom lệnh (`batch_orchestrate`) |
 
 ## Về thiết kế
 Xem mục "Bị chê" ở `04-gu-thiet-ke.md`.

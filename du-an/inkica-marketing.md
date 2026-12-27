@@ -22,3 +22,8 @@
 - Màu thương hiệu xanh `#1E40FF`, `#0EA5E9`, `#06B6D4`. Các màn nền sáng; văn phòng 3D gỗ tối, thanh nút và bảng nổi nền tối.
 - Văn phòng 3D và trò chơi: độ mượt trước hết. Chủ dự án rất thích pickleball. Trang phục không móp méo, người không giả, không anime.
 - Mọi phần phải tự học, tự vận hành, tự nâng cấp. Đăng ra ngoài, tiền, khách, xóa dữ liệu thì đề xuất rồi chờ.
+- **Tổ chức vận hành cho Antigravity / Claude điều phối trực tiếp (chủ dự án chốt 27/12/2026 11:21):**
+  - Tách rõ **Phản xạ nội bộ 0-token** (Rust + Postgres tự chạy crawl, chấm điểm phát hiện, chống trùng `claims`, khóa sự thật `facts`, cập nhật bộ nhớ 3 tầng, tính KPI `< 5 ms`) với **Não điều phối ngoài** (Antigravity / Claude cắm qua MCP `/api/orchestrator`).
+  - Dùng **Company Operating Graph** + 3 MCP tool siêu gọn (`get_company_digest` có `since_cursor` delta, `query_org_graph` 1-hop, `batch_orchestrate`) thay vì đọc tràn 40k ký tự hoặc gọi 8–10 vòng tool lẻ để cắt 80–90% token điều phối.
+  - Chuẩn hóa Master Data phòng ban & nhân sự trong DB (`mkt_departments`, `mkt_staff_profiles`, `mkt_module_settings`, `mkt_agent_memory` 3 tầng) thay cho định nghĩa phòng ban rải rác trong code và bảng `*_settings` 1 dòng.
+  - Trên máy phát triển, dùng **Graphify MCP** cục bộ (`C:\inkica-export\graphify-inkica\graphify-out\graph.json`, cập nhật AST 0-token bằng `C:\inkica-export\update-graphify.ps1`) để tra cứu phụ thuộc mã nguồn thay vì grep/đọc hàng chục file thô.

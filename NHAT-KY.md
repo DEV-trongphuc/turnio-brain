@@ -4,6 +4,7 @@ Mới nhất ở trên. Sửa skill ngay trong kho thì cột "Đổi gì" bắt
 
 | Lúc (giờ VN) | Ai | Đổi gì |
 |---|---|---|
+| 27/12/2026 11:36 | Antigravity, trực tiếp với chủ dự án | Cập nhật `du-an/inkica-marketing.md` và `nao/07-bai-hoc.md`: chuẩn vận hành Công ty Ảo cắm thẳng Antigravity/Claude (Company Operating Graph + 3 MCP tool nén token + Master Data phòng ban/bộ nhớ 3 tầng) và dùng Graphify MCP cục bộ 0-token cho dev |
 | 26/12/2026 22:05 | Claude, dự án Inkica Agent MKT | Chép từ bản gốc skill nút trò chơi: chữ tuyệt kỹ, màn ghép trận, chuột, phím, góc nhìn, thông báo |
 | 26/12/2026 19:05 | Claude, dự án Inkica Agent MKT | Chép từ bản gốc hai skill làm đẹp màn hình và nút trò chơi: lời chê 17:52 tới 18:11 |
 | 26/12/2026 18:33 | Antigravity, trực tiếp với chủ dự án | Cập nhật `nao/04-gu-thiet-ke.md` và `nao/07-bai-hoc.md`: luật khung ngăn kéo, thẻ/icon thêu, Inkica Bot `0 XP`, vệt game, giữ shop cũ tươi, chống 502 keep-alive và giữ riêng tư route Rust |
