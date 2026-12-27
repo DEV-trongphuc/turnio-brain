@@ -4,6 +4,7 @@ Mới nhất ở trên. Sửa skill ngay trong kho thì cột "Đổi gì" bắt
 
 | Lúc (giờ VN) | Ai | Đổi gì |
 |---|---|---|
+| 27/12/2026 11:47 | Antigravity, trực tiếp với chủ dự án | Thêm luật đánh giá lại cấu trúc & phản biện giả định định kỳ (`mkt_arch_audits` + `get_architecture_audit`) vào `du-an/inkica-marketing.md` để model mới thông minh hơn tự tối ưu lại hệ thống |
 | 27/12/2026 11:36 | Antigravity, trực tiếp với chủ dự án | Cập nhật `du-an/inkica-marketing.md` và `nao/07-bai-hoc.md`: chuẩn vận hành Công ty Ảo cắm thẳng Antigravity/Claude (Company Operating Graph + 3 MCP tool nén token + Master Data phòng ban/bộ nhớ 3 tầng) và dùng Graphify MCP cục bộ 0-token cho dev |
 | 26/12/2026 22:05 | Claude, dự án Inkica Agent MKT | Chép từ bản gốc skill nút trò chơi: chữ tuyệt kỹ, màn ghép trận, chuột, phím, góc nhìn, thông báo |
 | 26/12/2026 19:05 | Claude, dự án Inkica Agent MKT | Chép từ bản gốc hai skill làm đẹp màn hình và nút trò chơi: lời chê 17:52 tới 18:11 |
